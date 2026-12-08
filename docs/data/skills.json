@@ -1,5 +1,5 @@
 {
-  "total": 184,
+  "total": 185,
   "categories": [
     {
       "id": "basic",
@@ -216,9 +216,9 @@
       "desc": "打通 Agent 与 NotebookLM，Agent 可直接查询 NotebookLM 中的文档",
       "source": "teng-lin",
       "stars": "⭐ 19.1k",
-      "ver": "v0.8.6",
+      "ver": "v0.8.7",
       "verKind": "release",
-      "verDate": "2026-10-29",
+      "verDate": "2026-12-04",
       "updated": "2026-06-04"
     },
     {
@@ -233,7 +233,7 @@
       "stars": null,
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-10-16",
+      "verDate": "2026-11-30",
       "updated": "2026-06-04"
     },
     {
@@ -306,9 +306,9 @@
       "desc": "一句话生成动效视频：HTML/CSS/动画制作产品介绍/动态海报/知识视频，输出 MP4",
       "source": "heygen-com",
       "stars": null,
-      "ver": "v0.9.65",
+      "ver": "v0.10.22",
       "verKind": "release",
-      "verDate": "2026-11-18",
+      "verDate": "2026-12-08",
       "updated": "2026-06-05"
     },
     {
@@ -338,7 +338,7 @@
       "stars": null,
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-11-16",
+      "verDate": "2026-12-07",
       "updated": "2026-06-05"
     },
     {
@@ -441,9 +441,9 @@
       "desc": "AI Agent 专用 Office 文档工具：创建、编辑和自动化 Word/Excel/PPT，单二进制免装 Office",
       "source": "iOfficeAI",
       "stars": "⭐ 29.8k",
-      "ver": "v1.0.162",
+      "ver": "v1.0.164",
       "verKind": "release",
-      "verDate": "2026-11-16",
+      "verDate": "2026-12-07",
       "updated": "2026-08-12"
     },
     {
@@ -501,9 +501,9 @@
       "desc": "把技术类 PDF/EPUB/DOCX 书籍转化为可交互的 Agent Skill，按需加载章节",
       "source": "virgiliojr94",
       "stars": "⭐ 28k",
-      "ver": "v1.4.0",
+      "ver": "v2.1.0",
       "verKind": "release",
-      "verDate": "2026-08-10",
+      "verDate": "2026-12-03",
       "updated": "2026-06-20"
     },
     {
@@ -1238,7 +1238,7 @@
       "stars": null,
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-11-16",
+      "verDate": "2026-12-01",
       "updated": "2026-06-29"
     },
     {
@@ -1266,9 +1266,9 @@
       "desc": "开源 AI Agent 长期记忆平台：自托管知识图谱引擎，跨会话持久上下文",
       "source": "topoteretes",
       "stars": "⭐ 30.4k",
-      "ver": "v1.6.8",
+      "ver": "v1.6.12",
       "verKind": "release",
-      "verDate": "2026-11-12",
+      "verDate": "2026-12-04",
       "updated": "2026-06-29"
     },
     {
@@ -1281,9 +1281,9 @@
       "desc": "从 .claude 等目录提炼可复用结构化技能，系统化管理 Agent 能力",
       "source": "addyosmani",
       "stars": null,
-      "ver": "0.6.16",
+      "ver": "0.6.19",
       "verKind": "release",
-      "verDate": "2026-11-14",
+      "verDate": "2026-12-03",
       "updated": "2026-06-29"
     },
     {
@@ -1296,9 +1296,9 @@
       "desc": "LLM token 自动压缩：减少 60-95% token 消耗，支持 library / proxy / MCP 集成",
       "source": "headroomlabs-ai",
       "stars": null,
-      "ver": "v0.44.0",
+      "ver": "v0.45.0",
       "verKind": "release",
-      "verDate": "2026-11-10",
+      "verDate": "2026-11-22",
       "updated": "2026-06-29"
     },
     {
@@ -1326,9 +1326,9 @@
       "desc": "TypeScript 开源编码 Agent，高性能可扩展的 AI 编码助手",
       "source": "anomalyco",
       "stars": null,
-      "ver": "v1.19.6",
+      "ver": "v2.4.6",
       "verKind": "release",
-      "verDate": "2026-11-17",
+      "verDate": "2026-12-08",
       "updated": "2026-06-29"
     },
     {
@@ -1401,9 +1401,9 @@
       "desc": "把网站整成 LLM 能直接读的文本，不要 API Key 不要钱",
       "source": "unclecode",
       "stars": "⭐ 81k",
-      "ver": "v0.9.5",
+      "ver": "v0.9.6",
       "verKind": "release",
-      "verDate": "2026-10-14",
+      "verDate": "2026-11-20",
       "updated": "2026-07-01"
     },
     {
@@ -1416,9 +1416,9 @@
       "desc": "让 AI 像真人一样点鼠标、登录、填表，ETH Zurich 学生团队出品",
       "source": "browser-use",
       "stars": "⭐ 112k",
-      "ver": "1.0.6",
+      "ver": "1.0.11",
       "verKind": "release",
-      "verDate": "2026-11-16",
+      "verDate": "2026-12-02",
       "updated": "2026-07-01"
     },
     {
@@ -1431,9 +1431,9 @@
       "desc": "自动换代理/重试/伪装指纹/管队列，整套躲限制的爬虫框架",
       "source": "apify",
       "stars": null,
-      "ver": "v3.18.2",
+      "ver": "v4.0.0",
       "verKind": "release",
-      "verDate": "2026-09-29",
+      "verDate": "2026-12-03",
       "updated": "2026-07-01"
     },
     {
@@ -1461,9 +1461,9 @@
       "desc": "网站改版它自己适应，持续躲封禁，免费版能打付费的",
       "source": "D4Vinci",
       "stars": null,
-      "ver": "v0.5.1",
+      "ver": "v0.5.3",
       "verKind": "release",
-      "verDate": "2026-11-04",
+      "verDate": "2026-12-06",
       "updated": "2026-07-01"
     },
     {
@@ -1491,9 +1491,9 @@
       "desc": "微软出品：PDF/Office/HTML/图片批量转 Markdown 文本，开源免费",
       "source": "Microsoft",
       "stars": null,
-      "ver": "v0.1.9",
+      "ver": "v0.1.10",
       "verKind": "release",
-      "verDate": "2026-10-21",
+      "verDate": "2026-12-03",
       "updated": "2026-07-01"
     },
     {
@@ -1538,7 +1538,7 @@
       "stars": "⭐ 64k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-11-17",
+      "verDate": "2026-12-07",
       "updated": "2026-07-01"
     },
     {
@@ -1553,7 +1553,7 @@
       "stars": "⭐ 150k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-11-09",
+      "verDate": "2026-12-03",
       "updated": "2026-07-01"
     },
     {
@@ -1971,9 +1971,9 @@
       "desc": "200+ WebGPU 特效组件：渐变/噪点/玻璃/金属/光效/畸变/转场/模糊/光标特效，支持 React/Vue/Svelte/Solid/JS/Framer",
       "source": "shader-effects-inc",
       "stars": "⭐ 3.6k",
-      "ver": "v4.0.7",
+      "ver": "v5.0.1",
       "verKind": "release",
-      "verDate": "2026-11-06",
+      "verDate": "2026-12-04",
       "updated": "2026-10-09"
     },
     {
@@ -2046,9 +2046,9 @@
       "desc": "把代码、文档、SQL、配置、PDF 变成可查询知识图谱：本地确定性 AST 解析，每条边可解释，无需向量库",
       "source": "Graphify-Labs",
       "stars": "⭐ 125k，YC S26",
-      "ver": "v0.9.112",
+      "ver": "v0.9.128",
       "verKind": "release",
-      "verDate": "2026-11-17",
+      "verDate": "2026-12-07",
       "updated": "2026-10-15"
     },
     {
@@ -2061,9 +2061,9 @@
       "desc": "把任何想法、方案或代码库变成漂亮的交互式 HTML 图（架构/流程/时序/数据流/生命周期），可探索、可分享",
       "source": "tt-a1i",
       "stars": "⭐ 81k，GitHub Trending 周榜第一",
-      "ver": "v3.2.0",
+      "ver": "v3.3.5",
       "verKind": "release",
-      "verDate": "2026-10-19",
+      "verDate": "2026-12-06",
       "updated": "2026-10-15"
     },
     {
@@ -2076,9 +2076,9 @@
       "desc": "让 AI 编码 Agent 更懂设计的技能：1 个 skill + 24 个命令 + 实时浏览器迭代 + 59 条确定性检测规则",
       "source": "pbakaus / Paul Bakaus",
       "stars": "⭐ 78.9k",
-      "ver": "cli-v4.9.2",
+      "ver": "engine-v0.1.39",
       "verKind": "release",
-      "verDate": "2026-11-16",
+      "verDate": "2026-12-08",
       "updated": "2026-10-15"
     },
     {
@@ -2091,9 +2091,9 @@
       "desc": "让 Agent「说穴居人话」省 token：输出压缩 + 代理压缩，整段会话省 33% 输入 token，答案不变",
       "source": "JuliusBrussee",
       "stars": "⭐ 111k",
-      "ver": "v4.1.0",
+      "ver": "v5.1.0",
       "verKind": "release",
-      "verDate": "2026-11-08",
+      "verDate": "2026-11-30",
       "updated": "2026-10-15"
     },
     {
@@ -2151,9 +2151,9 @@
       "desc": "让编码 Agent 别把答案埋没：先给动作、编号步骤、结尾一个下一步，去掉寒暄和总结",
       "source": "ayghri",
       "stars": "⭐ 56.3k",
-      "ver": "v0.4.1",
+      "ver": "v0.5.0",
       "verKind": "release",
-      "verDate": "2026-10-19",
+      "verDate": "2026-12-06",
       "updated": "2026-10-15"
     },
     {
@@ -2181,9 +2181,9 @@
       "desc": "跨 Reddit/X/YouTube/TikTok/HN/Polymarket/GitHub 等平台，调研任何话题最近 30 天真实讨论，综合成带引用的简报",
       "source": "mvanhorn",
       "stars": "⭐ 63.9k",
-      "ver": "v4.3.2",
+      "ver": "v4.9.0",
       "verKind": "release",
-      "verDate": "2026-11-17",
+      "verDate": "2026-12-02",
       "updated": "2026-10-15"
     },
     {
@@ -2198,7 +2198,7 @@
       "stars": "⭐ 45k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-11-15",
+      "verDate": "2026-12-02",
       "updated": "2026-10-15"
     },
     {
@@ -2211,9 +2211,9 @@
       "desc": "面向营销的 AI Agent 技能合集：CRO、文案、SEO、分析、增长工程，40+ 个可复用营销技能",
       "source": "coreyhaines31 / Corey Haines",
       "stars": "⭐ 32.8k",
-      "ver": "v2.14.13",
+      "ver": "v2.14.47",
       "verKind": "release",
-      "verDate": "2026-11-18",
+      "verDate": "2026-12-06",
       "updated": "2026-10-15"
     },
     {
@@ -2241,9 +2241,9 @@
       "desc": "万物皆插件的开源 Agent Harness，Web UI / 桌面端 / CLI 三种形态，插件生态的底座",
       "source": "deepseek-ai",
       "stars": "⭐ 264k",
-      "ver": "dsh-v0.2.2-rc.4",
+      "ver": "dsh-v0.2.3-alpha.4",
       "verKind": "tag",
-      "verDate": "2026-11-17",
+      "verDate": "2026-12-05",
       "updated": "2026-10-28"
     },
     {
@@ -2256,9 +2256,9 @@
       "desc": "DSH 内置可视化插件市场：搜索、分类、一键安装升级，附带主题切换",
       "source": "dsh-market",
       "stars": "⭐ 9.3k",
-      "ver": "v1.73.20",
+      "ver": "v1.86.1",
       "verKind": "release",
-      "verDate": "2026-11-15",
+      "verDate": "2026-12-04",
       "updated": "2026-10-28"
     },
     {
@@ -2273,7 +2273,7 @@
       "stars": "⭐ 21.1k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-11-17",
+      "verDate": "2026-12-07",
       "updated": "2026-10-28"
     },
     {
@@ -2286,9 +2286,9 @@
       "desc": "上下文可视化与管理：组成、统计、演进、压缩、剪枝一目了然",
       "source": "bowenliang123",
       "stars": "⭐ 1.3k",
-      "ver": "v0.85.1",
+      "ver": "v0.91.1",
       "verKind": "release",
-      "verDate": "2026-11-15",
+      "verDate": "2026-12-08",
       "updated": "2026-10-28"
     },
     {
@@ -2301,9 +2301,9 @@
       "desc": "可扩展侧边栏底座：文件编辑/终端/侧边对话/Git/子代理页面，第三方可注册新页面",
       "source": "omdsh-dev",
       "stars": "⭐ 3.4k",
-      "ver": "v0.32.1",
+      "ver": "v0.33.0",
       "verKind": "release",
-      "verDate": "2026-11-12",
+      "verDate": "2026-11-24",
       "updated": "2026-10-28"
     },
     {
@@ -2316,9 +2316,9 @@
       "desc": "给纯文本模型外挂视觉：粘贴图片输出 OCR、版面与语义的结构化 JSON",
       "source": "liustack",
       "stars": "⭐ 3.9k",
-      "ver": "v3.27.5",
+      "ver": "v3.27.6",
       "verKind": "release",
-      "verDate": "2026-11-15",
+      "verDate": "2026-11-24",
       "updated": "2026-10-28"
     },
     {
@@ -2331,9 +2331,9 @@
       "desc": "文本模型的「眼睛」：免费视觉链 + 像素级工具（问答/定位/裁剪/OCR/抠图）",
       "source": "ysr666",
       "stars": "⭐ 1.1k",
-      "ver": "v3.4.0",
+      "ver": "v3.5.0",
       "verKind": "release",
-      "verDate": "2026-11-17",
+      "verDate": "2026-11-28",
       "updated": "2026-10-28"
     },
     {
@@ -2346,9 +2346,9 @@
       "desc": "给不会联网的模型补上搜索：免注册免 Key，返回结构化 JSON 证据",
       "source": "liustack",
       "stars": "⭐ 433",
-      "ver": "v5.10.14",
+      "ver": "v5.10.17",
       "verKind": "release",
-      "verDate": "2026-11-15",
+      "verDate": "2026-11-25",
       "updated": "2026-10-28"
     },
     {
@@ -2361,9 +2361,9 @@
       "desc": "给 DSH 加 Agent 团队：多角色并行协作、任务分派与结果汇总",
       "source": "NanmiCoder",
       "stars": "⭐ 1.5k",
-      "ver": "v0.1.30",
+      "ver": "v0.1.32",
       "verKind": "release",
-      "verDate": "2026-11-13",
+      "verDate": "2026-12-01",
       "updated": "2026-10-28"
     },
     {
@@ -2376,9 +2376,9 @@
       "desc": "扫码/凭据把飞书、微信、钉钉、QQ、Slack、Telegram 等 9 个 IM 接进 DSH",
       "source": "xmanrui",
       "stars": "⭐ 1.2k",
-      "ver": "v5.10.0",
+      "ver": "v5.12.0",
       "verKind": "release",
-      "verDate": "2026-11-03",
+      "verDate": "2026-12-05",
       "updated": "2026-10-28"
     },
     {
@@ -2406,9 +2406,9 @@
       "desc": "把表格/文档/幻灯片/多维表搬进 DSH，产出 xlsx/docx/pptx 并支持多 Agent 协作",
       "source": "dream-num",
       "stars": "⭐ 303",
-      "ver": "v0.3.9",
+      "ver": "v0.6.3",
       "verKind": "release",
-      "verDate": "2026-10-30",
+      "verDate": "2026-12-07",
       "updated": "2026-10-28"
     },
     {
@@ -2421,9 +2421,9 @@
       "desc": "火山引擎自进化上下文数据库，为 DSH 提供跨会话记忆、知识 RAG 与自动召回",
       "source": "volcengine",
       "stars": "⭐ 41k",
-      "ver": "v0.5.5",
+      "ver": "v0.5.8",
       "verKind": "release",
-      "verDate": "2026-11-13",
+      "verDate": "2026-12-07",
       "updated": "2026-10-28"
     },
     {
@@ -2436,9 +2436,9 @@
       "desc": "腾讯开源知识平台，给 DSH 四个只读工具：列库/混合检索/文档重组/带引用作答",
       "source": "Tencent",
       "stars": "⭐ 35.7k",
-      "ver": "v0.9.0",
+      "ver": "v0.9.1",
       "verKind": "release",
-      "verDate": "2026-10-29",
+      "verDate": "2026-11-24",
       "updated": "2026-10-28"
     },
     {
@@ -2466,9 +2466,9 @@
       "desc": "为 DSH 插件生态打造的桌面端，桌面本身也是插件，内置插件市场",
       "source": "anywhere-labs",
       "stars": "⭐ 33.6k",
-      "ver": "v2.0.23-next",
+      "ver": "v2.0.24-next",
       "verKind": "release",
-      "verDate": "2026-11-13",
+      "verDate": "2026-11-18",
       "updated": "2026-10-28"
     },
     {
@@ -2481,9 +2481,9 @@
       "desc": "在 DSH 里读 RSS：频道发现、原文/中文版本切换，并就当前文章向 AI 追问",
       "source": "joeseesun",
       "stars": "⭐ 54",
-      "ver": "v0.9.7",
+      "ver": "v0.9.8",
       "verKind": "release",
-      "verDate": "2026-11-17",
+      "verDate": "2026-11-18",
       "updated": "2026-10-28"
     },
     {
@@ -2496,9 +2496,9 @@
       "desc": "在 DSH 中读 EPUB/PDF/TXT/Markdown，划线、听书、记生词并导出笔记",
       "source": "joeseesun",
       "stars": "⭐ 5",
-      "ver": "v1.9.4",
+      "ver": "v1.9.5",
       "verKind": "release",
-      "verDate": "2026-11-17",
+      "verDate": "2026-11-18",
       "updated": "2026-10-28"
     },
     {
@@ -2511,9 +2511,9 @@
       "desc": "在 DSH 里逛 13,561 条设计参考、106 个交互标本，做审美测验并沉淀 Markdown 笔记",
       "source": "joeseesun",
       "stars": "⭐ 10",
-      "ver": "v0.1.7",
+      "ver": "v0.1.8",
       "verKind": "release",
-      "verDate": "2026-11-17",
+      "verDate": "2026-11-18",
       "updated": "2026-10-28"
     },
     {
@@ -2526,9 +2526,9 @@
       "desc": "DSH 起点页：会话搜索、今日重点、待办、记录与专注计时，一打开就知道该做什么",
       "source": "joeseesun",
       "stars": "⭐ 10",
-      "ver": "v0.3.6",
+      "ver": "v0.3.7",
       "verKind": "release",
-      "verDate": "2026-11-17",
+      "verDate": "2026-11-18",
       "updated": "2026-10-28"
     },
     {
@@ -2541,9 +2541,9 @@
       "desc": "可选 Bundle：在 Web/桌面 profile 管理 MCP 服务器、Chrome 连接与记忆设置",
       "source": "phoenixlucky",
       "stars": null,
-      "ver": "v1.0.33",
+      "ver": "v1.3.7",
       "verKind": "release",
-      "verDate": "2026-11-03",
+      "verDate": "2026-11-26",
       "updated": "2026-10-28"
     },
     {
@@ -2556,9 +2556,9 @@
       "desc": "可选主题 Bundle：六套壁纸主题 + 配色预览，含 VIP 金色光辉玻璃风格",
       "source": "phoenixlucky",
       "stars": null,
-      "ver": "v1.0.21",
+      "ver": "v1.2.7",
       "verKind": "release",
-      "verDate": "2026-11-03",
+      "verDate": "2026-11-21",
       "updated": "2026-10-28"
     },
     {
@@ -2573,7 +2573,7 @@
       "stars": "⭐ 62.1k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-11-12",
+      "verDate": "2026-12-07",
       "updated": "2026-10-28"
     },
     {
@@ -2586,9 +2586,9 @@
       "desc": "GitHub 官方 SDD 工具包：把「规格→计划→任务→实现→收敛」固化成 Agent 命令，也能修 Bug、评估想法、自定义流程",
       "source": "GitHub 官方",
       "stars": "⭐ 143.7k",
-      "ver": "v1.4.2",
+      "ver": "v1.4.8",
       "verKind": "release",
-      "verDate": "2026-11-17",
+      "verDate": "2026-12-04",
       "updated": "2026-10-29"
     },
     {
@@ -2616,9 +2616,9 @@
       "desc": "让 Claude 做出获奖级电影感落地页：40 个示例提示词 + 媒体架 + 55 条技法配方 + 截图自检修复循环",
       "source": "Motionsites-AI",
       "stars": "⭐ 903",
-      "ver": "v1.0.0",
+      "ver": "v2.0.0",
       "verKind": "release",
-      "verDate": "2026-10-26",
+      "verDate": "2026-11-23",
       "updated": "2026-10-29"
     },
     {
@@ -2691,9 +2691,9 @@
       "desc": "住在 DSH 里的透明动画桌宠：100+ 段动画、多开、拖拽物理、工作状态/余额联动，还内置 AI 素材链可自造宠物",
       "source": "PC2005-cloud",
       "stars": "⭐ 5.4k",
-      "ver": "v0.4.9",
+      "ver": "v0.4.13",
       "verKind": "release",
-      "verDate": "2026-11-14",
+      "verDate": "2026-12-07",
       "updated": "2026-11-03"
     },
     {
@@ -2706,9 +2706,9 @@
       "desc": "DSH 归档会话管理器：960px 居中面板统一搜索/收藏/预览/恢复/清理已归档与未归档会话，含空闲清理与孤儿子代理回收",
       "source": "MichengAI",
       "stars": "⭐ 283",
-      "ver": "v1.3.6",
+      "ver": "v1.6.0",
       "verKind": "release",
-      "verDate": "2026-11-14",
+      "verDate": "2026-12-07",
       "updated": "2026-11-04"
     },
     {
@@ -2721,9 +2721,9 @@
       "desc": "DeepSeek Harness 的 Android 客户端：手机本机装 Linux 环境直接跑 DSH，也能远程遥控电脑/服务器上的 DSH",
       "source": "ccch1mneyyy",
       "stars": "⭐ 8.4k",
-      "ver": "v1.1.0",
+      "ver": "v1.7.0",
       "verKind": "release",
-      "verDate": "2026-11-15",
+      "verDate": "2026-12-05",
       "updated": "2026-11-04"
     },
     {
@@ -2751,9 +2751,9 @@
       "desc": "DSH 开放插件市场：接入 dshopen.org 社区索引，分类搜索、今日推荐、收藏分组、版本切换与更新，附可选马卡龙主题",
       "source": "npm dsh-open-market（polang233）",
       "stars": null,
-      "ver": "dsh-open-market@0.4.1",
+      "ver": "dsh-open-market-v0.5.0",
       "verKind": "release",
-      "verDate": "2026-11-12",
+      "verDate": "2026-11-27",
       "updated": "2026-11-05"
     },
     {
@@ -2766,9 +2766,9 @@
       "desc": "让 OpenCode Zen / Go 模型在 DSH 内稳定可用：会话亲和、网关来源头、免费层工具回退、按模型路由四种协议，附实时额度计量",
       "source": "npm dsh-opencode-patch（viztor，MIT）",
       "stars": null,
-      "ver": "v1.9.2",
+      "ver": "v1.10.2",
       "verKind": "release",
-      "verDate": "2026-11-12",
+      "verDate": "2026-12-07",
       "updated": "2026-11-05"
     },
     {
@@ -2781,9 +2781,9 @@
       "desc": "把 Figma 原生画布接进 DSH：用自然语言读写设计、组件与变量、导出素材与截图，本地模式不消耗官方 MCP 额度",
       "source": "Duoasa",
       "stars": "⭐ 56",
-      "ver": "v0.4.1",
+      "ver": "v0.5.0",
       "verKind": "release",
-      "verDate": "2026-11-10",
+      "verDate": "2026-11-28",
       "updated": "2026-11-07"
     },
     {
@@ -2796,9 +2796,9 @@
       "desc": "Chrome/Edge/Firefox/MDN 共同维护的 Web 平台技能：250 个现代特性 + 203 个真实用例，引导 Agent 用原生 API 替代过时写法",
       "source": "GoogleChrome",
       "stars": "⭐ 7.6k",
-      "ver": "v1.0.1",
+      "ver": "v1.0.4",
       "verKind": "release",
-      "verDate": "2026-11-16",
+      "verDate": "2026-12-07",
       "updated": "2026-11-13"
     },
     {
@@ -2811,9 +2811,9 @@
       "desc": "同仓库的 Chrome 扩展技能包：Manifest V3、Service Worker、扩展 API 与 Chrome Web Store 发布规范",
       "source": "GoogleChrome",
       "stars": "⭐ 7.6k",
-      "ver": "v1.0.1",
+      "ver": "v1.0.4",
       "verKind": "release",
-      "verDate": "2026-11-16",
+      "verDate": "2026-12-07",
       "updated": "2026-11-13"
     },
     {
@@ -2826,9 +2826,9 @@
       "desc": "让 DSH Agent 真正操作 Windows 桌面与网页：UIA 读控件、OCR 读屏、后台点击输入、窗口管理，网页走 CDP 不抢鼠标",
       "source": "Yu-tao-Li（npm 0.5.7）",
       "stars": null,
-      "ver": "v0.6.0",
+      "ver": "v0.6.8",
       "verKind": "release",
-      "verDate": "2026-11-15",
+      "verDate": "2026-12-07",
       "updated": "2026-11-14"
     },
     {
@@ -2843,7 +2843,7 @@
       "stars": null,
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-11-17",
+      "verDate": "2026-12-02",
       "updated": "2026-11-17"
     },
     {
@@ -2856,10 +2856,25 @@
       "desc": "给编码 Agent 一个本地视频剪辑器：42 个 FFmpeg 工具 + 机器可读契约 + MCP server，剪片/字幕/改幅/响度/平台导出并自检",
       "source": "kajisho5",
       "stars": "⭐ 6.9k",
-      "ver": "v3.10.1",
+      "ver": "v4.40.11",
       "verKind": "release",
-      "verDate": "2026-11-15",
+      "verDate": "2026-12-07",
       "updated": "2026-11-17"
+    },
+    {
+      "id": 187,
+      "name": "pstack",
+      "cat": "dev",
+      "icon": "P",
+      "repo": "https://github.com/backnotprop/pstack",
+      "npm": null,
+      "desc": "Poteto（Cursor / React 核心团队）的严谨工程技能集：40+ Skills + 24 条原则 + poteto-mode 22 个 playbook，让 Agent 写得更少但更可靠",
+      "source": "backnotprop",
+      "stars": "⭐ 6.4k",
+      "ver": null,
+      "verKind": "branch",
+      "verDate": "2026-12-08",
+      "updated": "2026-12-08"
     }
   ]
 }
