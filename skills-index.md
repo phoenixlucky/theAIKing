@@ -1,8 +1,8 @@
 ---
 title:   "The AI King — AI 一键安装索引"
 version: "2.0"
-updated: "2026-12-08"
-total:   185
+updated: "2026-12-13"
+total:   245
 ---
 
 # 🎯 The AI King — AI 一键安装索引
@@ -21,17 +21,22 @@ total:   185
 
 | 字段 | 值 |
 |------|-----|
-| **来源** | Anthropic 官方 |
+| **来源** | Anthropic 官方（⭐ 207.6k） |
 | **分类** | 基础与元 Skill |
 | **一句话** | 创建 Skill 的 Skill，把重复工作流封装成 Skill |
-| **最新版本** | —（平台托管，无仓库版本） |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
 
 **安装指令：**
 
 ```
-安装 Skill Creator，来源：Anthropic 官方。
-安装后，告诉它你想创建一个什么样的 Skill，它会先问你几个问题确认需求细节，
-你回答完之后，它会按照规范把 Skill 创建好。
+安装 Skill Creator（Anthropic 官方版）。
+来源：https://github.com/anthropics/skills/tree/main/skills/skill-creator（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install example-skills@anthropic-agent-skills
+- 直接复制：把 skills/skill-creator 整个目录放进你的 skills 目录
+- Claude.ai 付费版已内置，直接说「用 skill-creator 帮我建一个 Skill」
+安装后，告诉它你想创建什么 Skill，它会先问清触发场景与边界，
+再按规范生成 SKILL.md 与配套脚本/资源，还能跑 eval 测触发准确率。
 ```
 
 ---
@@ -180,7 +185,7 @@ total:   185
 | **来源** | headroomlabs-ai |
 | **分类** | 基础与元 Skill |
 | **一句话** | LLM token 自动压缩：减少 60-95% token 消耗，支持 library / proxy / MCP 集成 |
-| **最新版本** | `v0.45.0`（2026-11-22） |
+| **最新版本** | `v0.46.0`（2026-12-09） |
 
 **安装指令：**
 
@@ -300,6 +305,205 @@ total:   185
   留意更正与未完成事项；行动遵循授权范围
 思想来源：庄子·大宗师「坐忘」＋《尉缭子·十二陵》的应变 / 预备 / 慎小。
 适合跨多轮续作、用户改方向、约束相互冲突、对话信息过载的场景。Apache-2.0。
+```
+
+---
+
+### 188 — openai-docs
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 基础与元 Skill |
+| **一句话** | 查 OpenAI / Codex 官方文档：模型选型、API 用法、升级迁移，回答带官方引用 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 openai-docs Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/openai-docs（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer openai-docs
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/openai-docs
+（.system 目录里也有一份随 Codex 自动安装；该仓库已标记 deprecated，官方迁移到 openai/plugins，现有 Skill 仍可装）
+安装后，Agent 回答 OpenAI / Codex 相关问题时先查官方文档再作答：
+- 模型选型、模型升级与 Prompt 升级建议
+- OpenAI API / Apps SDK 用法（配合 OpenAI docs MCP）
+- Codex 自身能力与各端差异（优先查 Codex 手册）
+输出带官方文档引用，不靠模型记忆硬答。
+```
+
+---
+
+### 189 — skill-creator（OpenAI 版）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 基础与元 Skill |
+| **一句话** | 把重复工作流写成符合规范的 Skill：触发词、结构、脚本与资源组织 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 skill-creator Skill（OpenAI 版）。
+来源：https://github.com/openai/skills/tree/main/skills/.system/skill-creator（⭐ 29.5k）
+说明：.system 下的 Skill 随最新版 Codex 自动安装，无需手动装；
+其他 Agent 可把该目录复制到自己的 skills 目录。
+安装后，让它按规范创建或更新 Skill：
+- 先问清用途、触发场景与边界，再写 SKILL.md
+- 组织 scripts / references / assets，控制上下文体积
+- 输出可直接放进 skills 目录的完整结构，并做一次自检
+```
+
+---
+
+### 190 — skill-installer
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 基础与元 Skill |
+| **一句话** | 从官方精选清单或 GitHub 仓库（含私有库）把 Skill 装进 $CODEX_HOME/skills |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 skill-installer Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.system/skill-installer（⭐ 29.5k）
+说明：.system 下的 Skill 随最新版 Codex 自动安装；其他 Agent 可复制该目录使用。
+安装后，在 Codex 里直接用 $skill-installer 管理 Skill：
+- $skill-installer gh-address-comments：按名称装精选 Skill
+- $skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/<name>：按 GitHub 目录 URL 装
+- 支持私有仓库、安装后重启 Codex 生效
+```
+
+---
+
+### 191 — plugin-creator
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 基础与元 Skill |
+| **一句话** | 生成 Codex 插件目录骨架：.codex-plugin/plugin.json、可选目录与 marketplace 元数据 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 plugin-creator Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.system/plugin-creator（⭐ 29.5k）
+说明：.system 下的 Skill 随最新版 Codex 自动安装；其他 Agent 可复制该目录使用。
+安装后，让它帮你搭 Codex 插件：
+- 创建 .codex-plugin/plugin.json 与推荐目录结构
+- 生成 skills / 命令 / 资源等占位文件，便于填充与测试
+- 维护 .agents/plugins/marketplace.json 的排序与展示信息
+```
+
+---
+
+### 192 — define-goal
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 基础与元 Skill |
+| **一句话** | 把模糊想法变成可量化目标：成功标准、衡量口径与验收条件 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 define-goal Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/define-goal（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer define-goal
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/define-goal
+安装后，在你只想「做点什么」但说不清要什么时：
+- 连续追问，把意图收敛成具体、可衡量的目标
+- 明确成功标准、数字口径和时间边界
+- 只负责立目标与改目标，不管长期执行与决策日志（那是别的 Skill）
+```
+
+---
+
+### 193 — migrate-to-codex
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 基础与元 Skill |
+| **一句话** | 把其他 Agent 的指令文件、skills、agents 与 MCP 配置迁移进 Codex 项目或全局配置 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 migrate-to-codex Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/migrate-to-codex（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer migrate-to-codex
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/migrate-to-codex
+安装后，可把现有 Agent 配置迁到 Codex：
+- 扫描 AGENTS.md / CLAUDE.md / .cursor 等指令文件
+- 迁移 skills、agents 与 MCP 服务器配置
+- 落到项目级或全局 Codex 配置，迁完给出变更清单
+```
+
+---
+
+### 231 — academy-guide
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 基础与元 Skill |
+| **一句话** | 回答「怎么用 Claude」时顺带推荐 Claude Academy 的课程/教程/用例，只在强匹配时推荐 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 academy-guide Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/academy-guide（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install example-skills@anthropic-agent-skills
+- 直接复制：把 skills/academy-guide 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，遇到「怎么用 Claude / 怎么开始」这类学习型问题，先正常回答，再补一条 Academy 推荐：
+- 课程（多课时，多带结课证书）、教程（单功能）、用例（带提示词示例）
+- 按产品给 hub 链接：Claude / Claude Code / Cowork / AI Fluency / 开发者平台
+- 只推强匹配内容，不编造 Academy 里没有的课，不打断正在干活的用户
+```
+
+---
+
+### 232 — discernment-nudge
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 基础与元 Skill |
+| **一句话** | 在用户可能照着行动的实质性回答后，补 2-3 个追问，帮他核对事实、推理与缺失上下文 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 discernment-nudge Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/discernment-nudge（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install example-skills@anthropic-agent-skills
+- 直接复制：把 skills/discernment-nudge 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，当回答包含用户可能直接行动的实质内容（建议、方案、估算、数据分析、事实结论）时：
+- 定稿前追加 2-3 个短追问，每个都扣住你刚写内容里的具体点
+- 引导三个动作：核对事实、追问推理假设、发现缺失上下文
+- 每段对话最多一次；琐碎 how-to、纯格式化、写代码、创意写作等场景不触发
 ```
 
 ---
@@ -535,7 +739,7 @@ Hal Stack 系列成员。
 | **来源** | DietrichGebert（⭐ 122k） |
 | **分类** | 开发与编码 |
 | **一句话** | 让 AI Agent 像资深懒人开发者一样思考：能省则省，YAGNI，用最少的代码完成任务 |
-| **最新版本** | `v5.3.3`（2026-10-29） |
+| **最新版本** | `v5.4.0`（2026-12-12） |
 
 **安装指令：**
 
@@ -556,7 +760,7 @@ Hal Stack 系列成员。
 | **来源** | anomalyco |
 | **分类** | 开发与编码 |
 | **一句话** | TypeScript 开源编码 Agent，高性能可扩展的 AI 编码助手 |
-| **最新版本** | `v2.4.6`（2026-12-08） |
+| **最新版本** | `v2.5.1`（2026-12-09） |
 
 **安装指令：**
 
@@ -651,7 +855,7 @@ Hal Stack 系列成员。
 | **来源** | Graphify-Labs（⭐ 125k，YC S26） |
 | **分类** | 开发与编码 |
 | **一句话** | 把代码、文档、SQL、配置、PDF 变成可查询知识图谱：本地确定性 AST 解析，每条边可解释，无需向量库 |
-| **最新版本** | `v0.9.128`（2026-12-07） |
+| **最新版本** | `v0.9.129`（2026-12-09） |
 
 **安装指令：**
 
@@ -679,7 +883,7 @@ CLI 命令为 graphify，PyPI 包名为 graphifyy（双 y）。
 | **来源** | GitHub 官方（⭐ 143.7k） |
 | **分类** | 开发与编码 |
 | **一句话** | GitHub 官方 SDD 工具包：把「规格→计划→任务→实现→收敛」固化成 Agent 命令，也能修 Bug、评估想法、自定义流程 |
-| **最新版本** | `v1.4.8`（2026-12-04） |
+| **最新版本** | `v1.5.0`（2026-12-09） |
 
 **安装指令：**
 
@@ -771,7 +975,7 @@ CLI 命令为 graphify，PyPI 包名为 graphifyy（双 y）。
 | **来源** | backnotprop（⭐ 6.4k） |
 | **分类** | 开发与编码 |
 | **一句话** | Poteto（Cursor / React 核心团队）的严谨工程技能集：40+ Skills + 24 条原则 + poteto-mode 22 个 playbook，让 Agent 写得更少但更可靠 |
-| **最新版本** | 默认分支（最新提交 2026-12-08，无 tag） |
+| **最新版本** | 默认分支（最新提交 2026-12-13，无 tag） |
 
 **安装指令：**
 
@@ -802,6 +1006,462 @@ CLI 命令为 graphify，PyPI 包名为 graphifyy（双 y）。
 
 ---
 
+### 194 — aspnet-core
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 开发与编码 |
+| **一句话** | ASP.NET Core 全栈官方指南：Blazor、Razor Pages、MVC、Minimal API、SignalR、gRPC |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 aspnet-core Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/aspnet-core（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer aspnet-core
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/aspnet-core
+安装后，按当前官方指引开发 .NET Web 应用：
+- Blazor Web App / Razor Pages / MVC / Minimal API / 控制器 Web API
+- SignalR、gRPC、中间件、依赖注入、配置
+- 认证授权、测试、性能、部署与版本升级
+```
+
+---
+
+### 195 — cli-creator
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 开发与编码 |
+| **一句话** | 从 API 文档 / OpenAPI / SDK / 脚本生成可组合 CLI：读写子命令、稳定 JSON、鉴权 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 cli-creator Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/cli-creator（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer cli-creator
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/cli-creator
+安装后，给一份 API 文档 / OpenAPI / curl 示例 / SDK，它会把 CLI 造出来：
+- 任意仓库可运行，读写命令可自由组合（Unix 管道友好）
+- 统一 JSON 输出，便于 Agent 继续消费
+- 处理鉴权与配置，并配套一个 companion skill
+```
+
+---
+
+### 196 — jupyter-notebook
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 开发与编码 |
+| **一句话** | 创建/编辑 .ipynb：实验、探索与教程，带模板和 new_notebook.py 辅助脚本 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 jupyter-notebook Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/jupyter-notebook（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer jupyter-notebook
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/jupyter-notebook
+安装后，需要写 notebook 时：
+- 按模板生成结构干净的 .ipynb（实验 / 探索 / 教程）
+- 用内置 new_notebook.py 起稿，避免手写 JSON 出错
+- 编辑既有 notebook 时保持单元格与输出整洁
+```
+
+---
+
+### 197 — gh-address-comments
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 开发与编码 |
+| **一句话** | 用 gh 处理当前分支 PR 的评审与 Issue 评论，先确认登录再动手 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 gh-address-comments Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/gh-address-comments（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer gh-address-comments
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/gh-address-comments
+安装后，让它处理当前分支 PR 的意见：
+- 先用 gh auth status 确认登录，未登录会提示你认证
+- 拉取评审评论与 Issue 评论，逐条对应修改
+- 处理完回报每条意见的处置结果
+```
+
+---
+
+### 198 — gh-fix-ci
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 开发与编码 |
+| **一句话** | 定位并修复 GitHub Actions 失败检查：读日志、给方案，批准后再改 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 gh-fix-ci Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer gh-fix-ci
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci
+安装后，CI 挂了可以直接找它：
+- 用 gh 查 PR 检查项与日志，归纳失败上下文
+- 先给修复计划，得到你明确同意后才改代码
+- 外部 CI（如 Buildkite）不代查，只给详情链接
+```
+
+---
+
+### 199 — yeet
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 开发与编码 |
+| **一句话** | 一条龙：暂存 → 提交 → 推送 → 开 PR（gh CLI），只在明确要求时触发 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 yeet Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/yeet（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer yeet
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/yeet
+安装后，只有你明确说「提交并开 PR」才会执行：
+- 检查改动、写提交信息、commit
+- push 分支并用 gh 开 Pull Request
+- 返回 PR 链接，不做额外操作
+```
+
+---
+
+### 200 — chatgpt-apps
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 开发与编码 |
+| **一句话** | 构建 ChatGPT Apps SDK 应用：MCP server + widget UI、UI 资源注册、CSP 与域名配置 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 chatgpt-apps Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/chatgpt-apps（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer chatgpt-apps
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/chatgpt-apps
+安装后，做 ChatGPT 应用时：
+- 设计 MCP 工具、注册 UI 资源、接 MCP Apps bridge 与 ChatGPT 兼容 API
+- 处理 Apps SDK 元数据、CSP 与域名设置
+- 先查官方文档再生成对齐规范的项目骨架
+```
+
+---
+
+### 201 — security-best-practices
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 开发与编码 |
+| **一句话** | Python / JS / TS / Go 安全最佳实践审查，仅在明确要求安全审查时触发 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 security-best-practices Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/security-best-practices（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer security-best-practices
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/security-best-practices
+安装后，你明确要求安全审查时才启用：
+- 按语言/框架给出安全最佳实践检查与改进建议
+- 覆盖 secure-by-default 写法
+- 只支持 Python、JavaScript/TypeScript、Go；普通 code review 不触发
+```
+
+---
+
+### 202 — security-threat-model
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 开发与编码 |
+| **一句话** | 基于仓库的威胁建模：信任边界、资产、攻击路径与缓解，输出 Markdown |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 security-threat-model Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer security-threat-model
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/security-threat-model
+安装后，对代码库或路径做 AppSec 威胁建模：
+- 枚举信任边界、资产、攻击者能力与滥用路径
+- 给出对应缓解措施
+- 输出一份简洁 Markdown 威胁模型；泛泛架构总结不触发
+```
+
+---
+
+### 203 — security-ownership-map
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 开发与编码 |
+| **一句话** | 从 git 历史算安全归属拓扑与巴士因子，导出 CSV/JSON 供图数据库可视化 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 security-ownership-map Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/security-ownership-map（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer security-ownership-map
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/security-ownership-map
+安装后，做安全视角的代码归属分析：
+- 人 → 文件的归属拓扑、巴士因子
+- 敏感代码归属、孤儿敏感代码、CODEOWNERS 与实际对比
+- 导出 CSV/JSON，接图数据库或可视化
+```
+
+---
+
+### 204 — winui-app
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 开发与编码 |
+| **一句话** | WinUI 3 / Windows App SDK 开发：C# + XAML、导航、控件与 CommunityToolkit |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 winui-app Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/winui-app（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer winui-app
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/winui-app
+安装后，开发现代 Windows 桌面应用：
+- 用官方指引 + WinUI Gallery 模式 + Windows App SDK 示例
+- XAML 布局、控件、导航与 CommunityToolkit 组件
+- 也能做环境检查、重构、排错与新建项目
+```
+
+---
+
+### 205 — cloudflare-deploy
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 开发与编码 |
+| **一句话** | 部署应用与基础设施到 Cloudflare：Workers、Pages 及相关平台服务 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 cloudflare-deploy Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/cloudflare-deploy（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer cloudflare-deploy
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/cloudflare-deploy
+安装后，说「部署到 Cloudflare」即可：
+- 选 Workers 或 Pages，按项目类型给部署方案
+- 处理构建、路由、绑定与域名
+- 执行部署并回报访问地址
+```
+
+---
+
+### 206 — netlify-deploy
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 开发与编码 |
+| **一句话** | 用 Netlify CLI 部署站点：预览与生产、链接仓库 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 netlify-deploy Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/netlify-deploy（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer netlify-deploy
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/netlify-deploy
+安装后，用 npx netlify 完成部署：
+- 预览部署与生产部署
+- 链接站点 / 仓库、配置构建
+- 返回部署链接
+```
+
+---
+
+### 207 — vercel-deploy
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 开发与编码 |
+| **一句话** | 部署应用与网站到 Vercel：生产或预览链接一条命令搞定 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 vercel-deploy Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/vercel-deploy（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer vercel-deploy
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/vercel-deploy
+安装后，说「部署我的应用 / 给我链接」即可：
+- 生产部署或预览部署
+- 自动识别框架与构建命令
+- 返回可访问链接
+```
+
+---
+
+### 208 — render-deploy
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 开发与编码 |
+| **一句话** | 部署到 Render：分析代码库、生成 render.yaml Blueprint、给 Dashboard 深链 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 render-deploy Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/render-deploy（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer render-deploy
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/render-deploy
+安装后，把项目部署到 Render：
+- 分析仓库判断服务类型与依赖
+- 生成 render.yaml Blueprint
+- 给出 Dashboard 深链完成最后确认
+```
+
+---
+
+### 233 — claude-api
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 开发与编码 |
+| **一句话** | Claude API / Anthropic SDK 实战参考：模型 ID、价格、参数、流式、工具调用、MCP、agents、缓存与迁移 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 claude-api Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/claude-api（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install example-skills@anthropic-agent-skills
+- 直接复制：把 skills/claude-api 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，写 Claude / Anthropic SDK 代码前先读它，不要凭记忆答：
+- 模型 ID、价格、上下文与参数；流式输出、tool use、MCP、agents
+- prompt caching、token 计数、模型迁移与弃用
+- 会先扫项目里的非 Anthropic 标记（openai / Gemini / Ollama 等），命中就停下来问你
+- 覆盖 Python / TypeScript 等语言的官方 SDK 写法
+```
+
+---
+
+### 234 — mcp-builder
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 开发与编码 |
+| **一句话** | 写高质量 MCP server：Python FastMCP 或 Node/TypeScript SDK，工具设计、资源与外部 API 集成 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 mcp-builder Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/mcp-builder（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install example-skills@anthropic-agent-skills
+- 直接复制：把 skills/mcp-builder 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，要做 MCP server 时按它的规范来：
+- 选型：Python（FastMCP）或 Node/TypeScript（MCP SDK）
+- 设计好用的工具：命名、参数、返回结构、错误处理
+- 集成外部 API / 服务，处理鉴权、分页与速率限制
+- 附测试与调试方式
+```
+
+---
+
+### 235 — webapp-testing
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 开发与编码 |
+| **一句话** | 用 Playwright 测本地 Web 应用：验证前端功能、调 UI、截图与读浏览器日志 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 webapp-testing Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/webapp-testing（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install example-skills@anthropic-agent-skills
+- 直接复制：把 skills/webapp-testing 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，本地起好服务后，用它做端到端验证：
+- 用 Playwright 打开页面，验证前端功能是否正常
+- 调试 UI 行为、复现交互问题
+- 截图取证、读取浏览器控制台日志
+- 适合回归验证与交付前自测
+```
+
+---
+
 ## 🎨 前端与设计
 
 UI 设计规范、视觉风格与动效，告别 AI 味界面。
@@ -810,17 +1470,22 @@ UI 设计规范、视觉风格与动效，告别 AI 味界面。
 
 | 字段 | 值 |
 |------|-----|
-| **来源** | Anthropic 官方 |
+| **来源** | Anthropic 官方（⭐ 207.6k） |
 | **分类** | 前端与设计 |
 | **一句话** | 去 AI 感设计，配色/字体/间距一键优化，输出专业级前端 |
-| **最新版本** | —（平台托管，无仓库版本） |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
 
 **安装指令：**
 
 ```
 安装 Frontend Design Skill。
-来源：Anthropic 官方出品。
-安装后，生成前端页面时自动应用专业设计规范。
+来源：https://github.com/anthropics/skills/tree/main/skills/frontend-design（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install example-skills@anthropic-agent-skills
+- 直接复制：把 skills/frontend-design 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，做新 UI 或改版时自动应用有方向感的设计规范：
+排版、字体、层级与视觉选择，避开模板化的默认长相。
 ```
 
 ---
@@ -1048,7 +1713,7 @@ HTML/CSS 设计系统，做出高质感前端。
 | **来源** | pbakaus / Paul Bakaus（⭐ 78.9k） |
 | **分类** | 前端与设计 |
 | **一句话** | 让 AI 编码 Agent 更懂设计的技能：1 个 skill + 24 个命令 + 实时浏览器迭代 + 59 条确定性检测规则 |
-| **最新版本** | `engine-v0.1.39`（2026-12-08） |
+| **最新版本** | `engine-v0.1.47`（2026-12-13） |
 
 **安装指令：**
 
@@ -1077,7 +1742,7 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 | **来源** | emilkowalski（⭐ 45k） |
 | **分类** | 前端与设计 |
 | **一句话** | Vercel/Linear 设计工程师 Emil Kowalski 的界面与动画技能包：让 Agent 选对缓动/时长/属性，做出「顺滑」的交互 |
-| **最新版本** | 默认分支（最新提交 2026-12-02，无 tag） |
+| **最新版本** | 默认分支（最新提交 2026-12-10，无 tag） |
 
 **安装指令：**
 
@@ -1131,7 +1796,7 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 | **来源** | cathrynlavery（⭐ 62.1k） |
 | **分类** | 前端与设计 |
 | **一句话** | 45 种编辑级图表：一句话让 Agent 产出单文件 HTML + SVG（架构/时序/ER/象限/桑基/甘特等），可拉取网站配色字体做品牌化 |
-| **最新版本** | 默认分支（最新提交 2026-12-07，无 tag） |
+| **最新版本** | 默认分支（最新提交 2026-12-12，无 tag） |
 
 **安装指令：**
 
@@ -1216,6 +1881,290 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 - Prompt 模式：改为输出适配 Lovable / Bolt / v0 / Cursor / Manus / Google AI Studio / Kimi 的提示词
 建议装 Playwright（pip install playwright && python -m playwright install chromium）以启用自检。
 指令与代码 MIT；示例提示词与媒体版权归 MotionSites（可在用本 skill 做的站点中使用）。
+```
+
+---
+
+### 209 — figma
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 前端与设计 |
+| **一句话** | 用 Figma MCP 读设计上下文、截图、变量与资源，把节点翻译成生产代码 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 figma Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/figma（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer figma
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/figma
+需要先连上 Figma MCP server。
+安装后，遇到 Figma 链接 / 节点 ID / 设计转代码时：
+- 拉取设计上下文、截图、变量与切图资源
+- 把 Figma 节点翻译成生产代码
+- 也能排查 Figma MCP 的连接问题
+```
+
+---
+
+### 210 — figma-use
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 前端与设计 |
+| **一句话** | 调用 use_figma 前的强制前置 Skill：在 Figma 文件里执行 JS 读写画布 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 figma-use Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/figma-use（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer figma-use
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/figma-use
+说明：这是调用 use_figma 工具的强制前置，跳过会踩常见坑。
+安装后，需要读写 Figma 画布时：
+- 创建/编辑/删除节点、批量设样式
+- 建变量、组件与自动布局
+- 通过插件 API 完成需要 JS 执行的操作
+```
+
+---
+
+### 211 — figma-create-new-file
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 前端与设计 |
+| **一句话** | 新建空白 Figma / FigJam 文件，必要时用 whoami 解析 plan |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 figma-create-new-file Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/figma-create-new-file（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer figma-create-new-file
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/figma-create-new-file
+安装后，要新建设计文件时：
+- 用法：/figma-create-new-file [editorType] [fileName]
+- 例如 /figma-create-new-file figjam My Whiteboard
+- 需要时用 whoami 判断 plan，再决定文件落在哪
+```
+
+---
+
+### 212 — figma-implement-design
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 前端与设计 |
+| **一句话** | Figma 设计 1:1 落地为生产代码，按规格实现组件 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 figma-implement-design Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/figma-implement-design（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer figma-implement-design
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/figma-implement-design
+安装后，给 Figma 链接或说「实现这个设计」：
+- 按设计规格生成 1:1 视觉还原的 UI 代码
+- 复用项目现有组件与样式体系
+- 需要写画布时改用 figma-use（本 Skill 只负责实现代码）
+```
+
+---
+
+### 213 — figma-generate-design
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 前端与设计 |
+| **一句话** | 把页面/多段布局写进 Figma：从代码到画布，配合 figma-use |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 figma-generate-design Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/figma-generate-design（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer figma-generate-design
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/figma-generate-design
+安装后，想把应用页面 / 多段布局搬进 Figma 时用它：
+- 「把这个页面画进 Figma」「create a screen」这类请求
+- 与 figma-use 配合：本 Skill 管布局与结构，figma-use 管画布 API
+- 也可反向把 Figma 页面更新到与代码一致
+```
+
+---
+
+### 214 — figma-generate-library
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 前端与设计 |
+| **一句话** | 从代码库搭 Figma 设计系统：变量/Token、组件库、明暗主题、代码与设计对齐 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 figma-generate-library Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/figma-generate-library（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer figma-generate-library
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/figma-generate-library
+安装后，从代码库生成或更新 Figma 设计系统：
+- 建变量 / Token、组件库、明暗主题
+- 补设计基础文档，拉齐代码与设计的差异
+- 讲清「建什么、按什么顺序建」，具体画布调用交给 figma-use
+```
+
+---
+
+### 215 — figma-code-connect-components
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 前端与设计 |
+| **一句话** | 用 Code Connect 把 Figma 设计组件映射到代码组件 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 figma-code-connect-components Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/figma-code-connect-components（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer figma-code-connect-components
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/figma-code-connect-components
+安装后，需要建立设计 → 代码映射时：
+- 用 Code Connect 工具把 Figma 组件连到代码组件
+- 说「code connect」「把这个组件映射到代码」即可
+- 需要写画布时改用 figma-use
+```
+
+---
+
+### 216 — figma-create-design-system-rules
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 前端与设计 |
+| **一句话** | 为代码库生成项目专属设计系统规则，规范 Figma → 代码流程 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 figma-create-design-system-rules Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/figma-create-design-system-rules（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer figma-create-design-system-rules
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/figma-create-design-system-rules
+需要 Figma MCP 连接。
+安装后，让它给项目定设计规矩：
+- 生成代码库专属的设计系统规则
+- 统一命名、Token、组件与间距约定
+- 后续 Figma → 代码流程都按这套规则走
+```
+
+---
+
+### 236 — brand-guidelines
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 前端与设计 |
+| **一句话** | 把 Anthropic 官方品牌色与字体应用到任意产物，统一企业视觉 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 brand-guidelines Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/brand-guidelines（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install example-skills@anthropic-agent-skills
+- 直接复制：把 skills/brand-guidelines 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，需要品牌一致性时套用它：
+- Anthropic 官方品牌配色与字体排版
+- 应用到幻灯片、文档、网页、图表等任意产物
+- 有公司设计规范时也可作为参考样板
+- 产出统一、克制、不花哨的视觉
+```
+
+---
+
+### 237 — theme-factory
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 前端与设计 |
+| **一句话** | 给幻灯片/文档/报告/HTML 落地页套主题：10 套预设配色与字体，也能现生成新主题 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 theme-factory Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/theme-factory（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install example-skills@anthropic-agent-skills
+- 直接复制：把 skills/theme-factory 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，已有产物想统一风格时：
+- 10 套预设主题，含配色与字体搭配
+- 适用于幻灯片、文档、报告、HTML 落地页
+- 也能按需即时生成一套新主题
+- 一次套用，全篇风格一致
+```
+
+---
+
+### 238 — web-artifacts-builder
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 前端与设计 |
+| **一句话** | 构建复杂 claude.ai HTML artifact：React + Tailwind + shadcn/ui，支持状态、路由与多组件 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 web-artifacts-builder Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install example-skills@anthropic-agent-skills
+- 直接复制：把 skills/web-artifacts-builder 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，要做复杂 artifact（不是单文件小页面）时：
+- 技术栈：React + Tailwind CSS + shadcn/ui
+- 支持状态管理、路由与多组件组合
+- 适合仪表盘、交互工具、多步骤流程
+- 简单单文件 HTML/JSX 不必用它，避免过度工程
 ```
 
 ---
@@ -1469,6 +2418,135 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 
 ---
 
+### 217 — imagegen
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 内容创作 |
+| **一句话** | 生成或编辑位图：照片、插画、纹理、贴图、抠图与视觉变体 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 imagegen Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.system/imagegen（⭐ 29.5k）
+说明：.system 下的 Skill 随最新版 Codex 自动安装；其他 Agent 可复制该目录使用。
+安装后，需要 AI 位图素材时：
+- 生成全新图片，或基于参考图做变换与变体
+- 照片、插画、纹理、精灵图、mockup、透明底抠图
+- 只做位图；仓库内代码/矢量图形不归它管
+```
+
+---
+
+### 218 — hatch-pet
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 内容创作 |
+| **一句话** | 做 Codex 动画宠物：角色图 → 8x9 精灵图集，含校验、视觉 QA 与打包 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 hatch-pet Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/hatch-pet（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer hatch-pet
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/hatch-pet
+安装后，可以用角色图 / 生成图 / 品牌元素做宠物：
+- 产出 8x9 动画精灵图集，空白格透明
+- 支持非像素风与公司吉祥物风格
+- 带校验、视觉 QA 接触表与打包流程
+```
+
+---
+
+### 239 — algorithmic-art
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 内容创作 |
+| **一句话** | 用 p5.js 做生成艺术：种子随机、流场、粒子系统与交互参数探索 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 algorithmic-art Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/algorithmic-art（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install example-skills@anthropic-agent-skills
+- 直接复制：把 skills/algorithmic-art 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，要做生成艺术 / 算法艺术时：
+- p5.js + 种子随机（seed），结果可复现
+- 流场、粒子系统等经典生成手法
+- 暴露交互参数供你实时调参与探索
+- 坚持原创，不复制在世艺术家的作品
+```
+
+---
+
+### 240 — canvas-design
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 内容创作 |
+| **一句话** | 用设计方法论产出 PNG/PDF 视觉作品：海报、艺术图与静态设计 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 canvas-design Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/canvas-design（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install example-skills@anthropic-agent-skills
+- 直接复制：把 skills/canvas-design 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，要做静态视觉作品时：
+- 输出 .png 与 .pdf，适合海报、艺术图、封面
+- 按设计原则组织版式、留白与层级
+- 原创设计，不抄袭现有艺术家
+- 适合需要「一张图能交付」的场景
+```
+
+---
+
+### 241 — slack-gif-creator
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 内容创作 |
+| **一句话** | 为 Slack 制作动图 GIF：尺寸约束、校验工具与动画创意 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 slack-gif-creator Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install example-skills@anthropic-agent-skills
+- 直接复制：把 skills/slack-gif-creator 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，要给 Slack 做动图时：
+- 内置 Slack 的尺寸/体积约束与校验工具
+- 提供动画创意与实现方式
+- 产出可直接拖进 Slack 的 GIF
+- 说「给 Slack 做个 X 的 GIF」即可触发
+```
+
+---
+
 ## 📄 文档处理
 
 Office/PDF 文档创建、编辑与格式转换。
@@ -1639,6 +2717,293 @@ OCR 提取能力已并入内置 pdf Skill（skills/productivity/pdf，含 pymupd
 
 ---
 
+### 219 — pdf（OpenAI 版）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 文档处理 |
+| **一句话** | PDF 读取、生成与审阅：渲染做视觉检查，用 reportlab / pdfplumber / pypdf 提取与生成 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 pdf Skill（OpenAI 版）。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/pdf（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer pdf
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/pdf
+安装后，处理版式敏感的 PDF 任务：
+- 先用 Poppler 渲染页面做视觉检查，再判断内容
+- reportlab 生成、pdfplumber / pypdf 提取
+- 读取、创建、审阅 PDF 一条龙
+```
+
+---
+
+### 220 — notion-knowledge-capture
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 文档处理 |
+| **一句话** | 把对话与决策沉淀成 Notion 结构化页面：wiki、how-to、决策、FAQ |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 notion-knowledge-capture Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/notion-knowledge-capture（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer notion-knowledge-capture
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/notion-knowledge-capture
+安装后，把聊天记录 / 笔记整理进 Notion：
+- 转成 wiki 条目、how-to、决策记录或 FAQ
+- 自动补全双向链接与页面归属
+- 需要 Notion MCP / 对应连接
+```
+
+---
+
+### 221 — notion-research-documentation
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 文档处理 |
+| **一句话** | 跨 Notion 资料研究并综合成简报、对比或报告，带引用 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 notion-research-documentation Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer notion-research-documentation
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation
+安装后，让它跨多个 Notion 来源做研究：
+- 综合成简报、对比表或报告
+- 结论逐条带来源引用
+- 结果可直接写回 Notion
+```
+
+---
+
+### 222 — notion-spec-to-implementation
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 文档处理 |
+| **一句话** | 把 Notion 规格变成实施计划、任务与进度跟踪 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 notion-spec-to-implementation Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/notion-spec-to-implementation（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer notion-spec-to-implementation
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/notion-spec-to-implementation
+安装后，贴 PRD / 功能规格即可：
+- 拆成实施计划与可执行任务
+- 在 Notion 建任务页并维护进度
+- 规格变更时同步更新任务
+```
+
+---
+
+### 223 — notion-meeting-intelligence
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 文档处理 |
+| **一句话** | 用 Notion 上下文准备会议：议程、预读材料、按参会人定制 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 notion-meeting-intelligence Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/notion-meeting-intelligence（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer notion-meeting-intelligence
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/notion-meeting-intelligence
+安装后，开会前让它准备材料：
+- 从 Notion 捞相关背景与历史决策
+- 起草议程与预读材料
+- 按参会人角色调整详略
+```
+
+---
+
+### 242 — doc-coauthoring
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 文档处理 |
+| **一句话** | 结构化文档共创流程：文档、提案、技术规格、决策文档，迭代到读者可用 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 doc-coauthoring Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install example-skills@anthropic-agent-skills
+- 直接复制：把 skills/doc-coauthoring 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，要写正式文档时，它带你走完整流程：
+- 先把上下文高效倒给它（背景、读者、约束）
+- 分轮迭代写作与修改，而不是一次成稿
+- 交付前验证「读者能否看懂、能否照着做」
+- 适用：文档、提案、技术规格、决策记录
+```
+
+---
+
+### 243 — internal-comms
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 文档处理 |
+| **一句话** | 按公司口味写内部沟通：状态汇报、管理层更新、3P、newsletter、FAQ、事故复盘 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 internal-comms Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/internal-comms（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install example-skills@anthropic-agent-skills
+- 直接复制：把 skills/internal-comms 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，写内部沟通材料时套用公司常用格式：
+- 状态汇报、管理层更新、3P（progress/plans/problems）
+- 公司 newsletter、FAQ、项目进展
+- 事故复盘与对外口径
+- 语气与结构贴合团队既有习惯
+```
+
+---
+
+### 244 — docx（Anthropic 版）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 文档处理 |
+| **一句话** | Claude 官方 Word 能力：创建/读取/编辑 .docx/.dotx，目录、样式、表格、修订与批注 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 docx Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/docx（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install document-skills@anthropic-agent-skills
+- 直接复制：把 skills/docx 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，处理 Word 文档时用它（Claude 文档能力背后的官方实现）：
+- 创建 .docx / .dotx：封面、目录、页眉页脚、表格、图表
+- 读取、提取文本与结构；编辑现有文档
+- 支持修订跟踪（track changes）与批注
+- 注意：这是 Anthropic 官方版，和索引里 kimi-skills 的 docx 不是同一份
+```
+
+---
+
+### 245 — pdf（Anthropic 版）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 文档处理 |
+| **一句话** | Claude 官方 PDF 能力：读取/提取、合并拆分、旋转、水印、创建、填表、加解密、提图 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 pdf Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/pdf（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install document-skills@anthropic-agent-skills
+- 直接复制：把 skills/pdf 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，处理 PDF 时用它（Claude 文档能力背后的官方实现）：
+- 读取与提取文本、表格、图片
+- 合并 / 拆分 / 旋转页面，加水印
+- 新建 PDF、填写表单、加密解密
+- 注意：这是 Anthropic 官方版，和 zavora-ai、OpenAI 的 pdf 不是同一份
+```
+
+---
+
+### 246 — pptx
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 文档处理 |
+| **一句话** | Claude 官方 PPT 能力：创建/解析 .pptx/.potx，幻灯片、版式、备注与内容提取 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 pptx Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/pptx（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install document-skills@anthropic-agent-skills
+- 直接复制：把 skills/pptx 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，处理演示文稿时用它：
+- 创建幻灯片 / 提案 / 路演稿（.pptx）
+- 解析与提取文本、结构、备注（含 .potx 模板）
+- 保持版式与母版规范
+- 只要任务里出现 .pptx / .potx 就该触发
+```
+
+---
+
+### 247 — xlsx
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | Anthropic 官方（⭐ 207.6k） |
+| **分类** | 文档处理 |
+| **一句话** | Claude 官方表格能力：读写 .xlsx/.xlsm/.csv/.tsv，公式、格式、图表与数据清洗 |
+| **最新版本** | 默认分支（最新提交 2026-12-04，无 tag） |
+
+**安装指令：**
+
+```
+安装 xlsx Skill。
+来源：https://github.com/anthropics/skills/tree/main/skills/xlsx（⭐ 207.6k）
+安装方式（任选）：
+- Claude Code：/plugin marketplace add anthropics/skills，再 /plugin install document-skills@anthropic-agent-skills
+- 直接复制：把 skills/xlsx 目录放进你的 skills 目录
+- Claude.ai 付费版已内置
+安装后，处理表格时用它：
+- 打开、读取、编辑 .xlsx / .xlsm / .xltx / .csv / .tsv
+- 加列、算公式、做格式、画图表
+- 清洗脏数据、做汇总分析
+- 新建表格也一样，保持可继续编辑的工作簿结构
+```
+
+---
+
 ## 🎬 视频制作
 
 视频生成、剪辑、动画与导演制作管线。
@@ -1650,7 +3015,7 @@ OCR 提取能力已并入内置 pdf Skill（skills/productivity/pdf，含 pymupd
 | **来源** | heygen-com |
 | **分类** | 视频制作 |
 | **一句话** | 一句话生成动效视频：HTML/CSS/动画制作产品介绍/动态海报/知识视频，输出 MP4 |
-| **最新版本** | `v0.10.22`（2026-12-08） |
+| **最新版本** | `v0.10.40`（2026-12-12） |
 
 **安装指令：**
 
@@ -1811,7 +3176,7 @@ OCR 提取能力已并入内置 pdf Skill（skills/productivity/pdf，含 pymupd
 | **来源** | calesthio |
 | **分类** | 视频制作 |
 | **一句话** | 世界首个开源 agentic 视频生产系统：12 条 pipeline、100+ 工具、700+ agent skills |
-| **最新版本** | 默认分支（最新提交 2026-12-01，无 tag） |
+| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
 
 **安装指令：**
 
@@ -1880,7 +3245,7 @@ OCR 提取能力已并入内置 pdf Skill（skills/productivity/pdf，含 pymupd
 | **来源** | alchaincyf / 花叔（⭐ 2.7k） |
 | **分类** | 视频制作 |
 | **一句话** | 用代码让画动起来：35 种艺术风格配方 + 9 种解说语法，让 coding agent 把艺术风格写成会动的画 |
-| **最新版本** | `v1.3.1`（2026-11-15） |
+| **最新版本** | `v1.3.2`（2026-12-11） |
 
 **安装指令：**
 
@@ -1972,7 +3337,7 @@ OCR 提取能力已并入内置 pdf Skill（skills/productivity/pdf，含 pymupd
 | **来源** | kajisho5（⭐ 6.9k） |
 | **分类** | 视频制作 |
 | **一句话** | 给编码 Agent 一个本地视频剪辑器：42 个 FFmpeg 工具 + 机器可读契约 + MCP server，剪片/字幕/改幅/响度/平台导出并自检 |
-| **最新版本** | `v4.40.11`（2026-12-07） |
+| **最新版本** | `v4.40.16`（2026-12-10） |
 
 **安装指令：**
 
@@ -2266,7 +3631,7 @@ MCP：通过 mcp/server.py 以 stdio 提供；默认 tools/list 只暴露核心 
 | **来源** | coreyhaines31 / Corey Haines（⭐ 32.8k） |
 | **分类** | 商业与金融 |
 | **一句话** | 面向营销的 AI Agent 技能合集：CRO、文案、SEO、分析、增长工程，40+ 个可复用营销技能 |
-| **最新版本** | `v2.14.47`（2026-12-06） |
+| **最新版本** | `v2.14.59`（2026-12-11） |
 
 **安装指令：**
 
@@ -2565,6 +3930,56 @@ MCP：通过 mcp/server.py 以 stdio 提供；默认 tools/list 只暴露核心 
 
 ---
 
+### 224 — linear
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 集成与协作 |
+| **一句话** | 读写 Linear 的 issue、项目与团队工作流 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 linear Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/linear（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer linear
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/linear
+安装后，可以直接操作 Linear：
+- 查看、创建、更新 issue 与项目
+- 配置团队工作流与状态
+- 需要 Linear MCP / API 授权
+```
+
+---
+
+### 225 — sentry
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 集成与协作 |
+| **一句话** | 查 Sentry issue/事件、汇总近期生产错误与健康数据（只读） |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 sentry Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/sentry（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer sentry
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/sentry
+安装后，排查线上问题时：
+- 用 sentry 命令查 issue / 事件详情
+- 汇总近期生产错误与健康指标
+- 只做只读查询，不改配置
+```
+
+---
+
 ## 🔍 搜索与浏览
 
 搜索引擎与浏览器自动化，获取实时信息。
@@ -2655,7 +4070,7 @@ MCP：通过 mcp/server.py 以 stdio 提供；默认 tools/list 只暴露核心 
 | **来源** | browser-use（⭐ 112k） |
 | **分类** | 搜索与浏览 |
 | **一句话** | 让 AI 像真人一样点鼠标、登录、填表，ETH Zurich 学生团队出品 |
-| **最新版本** | `1.0.11`（2026-12-02） |
+| **最新版本** | `1.0.12`（2026-12-08） |
 
 **安装指令：**
 
@@ -2722,7 +4137,7 @@ MCP：通过 mcp/server.py 以 stdio 提供；默认 tools/list 只暴露核心 
 | **来源** | mvanhorn（⭐ 63.9k） |
 | **分类** | 搜索与浏览 |
 | **一句话** | 跨 Reddit/X/YouTube/TikTok/HN/Polymarket/GitHub 等平台，调研任何话题最近 30 天真实讨论，综合成带引用的简报 |
-| **最新版本** | `v4.9.0`（2026-12-02） |
+| **最新版本** | `v4.10.0`（2026-12-10） |
 
 **安装指令：**
 
@@ -2744,6 +4159,56 @@ MIT 开源、本地运行、2700+ 测试。
 
 ---
 
+### 226 — playwright
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 搜索与浏览 |
+| **一句话** | 终端驱动真实浏览器：导航、填表、快照、截图、取数、调试 UI 流程 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 playwright Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/playwright（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer playwright
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/playwright
+安装后，用 playwright-cli 或内置包装脚本操作浏览器：
+- 导航、填表、交互与页面快照
+- 截图、批量取数与 UI 流程调试
+- 适合可重复、脚本化的浏览器任务
+```
+
+---
+
+### 227 — playwright-interactive
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 搜索与浏览 |
+| **一句话** | 通过 js_repl 保持浏览器/Electron 长连接，快速迭代调试 UI |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 playwright-interactive Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/playwright-interactive（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer playwright-interactive
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/playwright-interactive
+安装后，调试 UI 时用它保持一个常驻浏览器 / Electron 会话：
+- 复用同一页面上下文，不反复启动
+- 边改边看，适合高频迭代
+- 需要 js_repl 环境
+```
+
+---
+
 ## 🕷️ 数据采集与爬虫
 
 网页抓取、爬虫框架与反爬伪装。
@@ -2755,7 +4220,7 @@ MIT 开源、本地运行、2700+ 测试。
 | **来源** | Panniantong |
 | **分类** | 数据采集与爬虫 |
 | **一句话** | 一 CLI 零 API 费用实时抓取 Twitter/X、Reddit、YouTube、GitHub、Bilibili、小红书情报 |
-| **最新版本** | `v1.6.1`（2026-11-01） |
+| **最新版本** | `v1.6.2`（2026-12-12） |
 
 **安装指令：**
 
@@ -2915,7 +4380,7 @@ MIT 开源、本地运行、2700+ 测试。
 | **来源** | NanmiCoder（⭐ 64k） |
 | **分类** | 数据采集与爬虫 |
 | **一句话** | 多平台自媒体数据采集：小红书/抖音/B站/微博/快手/贴吧/知乎，支持关键词搜索和评论爬取 |
-| **最新版本** | 默认分支（最新提交 2026-12-07，无 tag） |
+| **最新版本** | 默认分支（最新提交 2026-12-08，无 tag） |
 
 **安装指令：**
 
@@ -3022,7 +4487,7 @@ MIT 开源、本地运行、2700+ 测试。
 | **来源** | Genymobile（⭐ 149k） |
 | **分类** | 终端与自动化 |
 | **一句话** | 用电脑远程操控安卓手机，专治那些只有 App 没网页的数据源 |
-| **最新版本** | `v5.0.1`（2026-10-08） |
+| **最新版本** | `v5.1`（2026-12-11） |
 
 **安装指令：**
 
@@ -3081,6 +4546,31 @@ MIT 开源、本地运行、2700+ 测试。
 - 可选行：活跃工具、运行中的 Agent、todo 进度、会话时长、成本、缓存命中率等
 - /claude-hud:configure 配置布局与元素，支持中英文标签，本地运行、无网络请求
 MIT 开源。要求 Claude Code v2.1.260+、Node.js 18+（或 Bun）。
+```
+
+---
+
+### 228 — screenshot
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 终端与自动化 |
+| **一句话** | 系统级截图：全屏、指定窗口/应用、或像素区域 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 screenshot Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/screenshot（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer screenshot
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/screenshot
+安装后，你明确要「截图」时：
+- 全屏、指定应用/窗口或像素区域
+- 工具自带截图能力不可用时兜底
+- 产出图片文件供后续分析
 ```
 
 ---
@@ -3405,6 +4895,57 @@ MIT 开源。要求 Claude Code v2.1.260+、Node.js 18+（或 Bun）。
 
 ---
 
+### 229 — speech
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 生活与媒体 |
+| **一句话** | OpenAI Audio API 文本转语音：旁白、无障碍朗读、批量音频（需 OPENAI_API_KEY） |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 speech Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/speech（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer speech
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/speech
+需要 OPENAI_API_KEY 才能真实调用。
+安装后，用内置 scripts/text_to_speech.py 做语音：
+- 旁白 / 配音、无障碍朗读、音频提示词
+- 批量语音生成，内置多种音色
+- 自定义声音克隆不在范围内
+```
+
+---
+
+### 230 — transcribe
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | OpenAI 官方（⭐ 29.5k） |
+| **分类** | 生活与媒体 |
+| **一句话** | 音视频转文字，支持说话人分离与已知说话人提示 |
+| **最新版本** | 默认分支（最新提交 2026-06-24，无 tag） |
+
+**安装指令：**
+
+```
+安装 transcribe Skill。
+来源：https://github.com/openai/skills/tree/main/skills/.curated/transcribe（⭐ 29.5k）
+安装（Codex）：
+- 在 Codex 里直接执行：$skill-installer transcribe
+- 或指定目录：$skill-installer install https://github.com/openai/skills/tree/main/skills/.curated/transcribe
+安装后，把录音 / 视频转成文字：
+- 可选说话人分离（diarization）
+- 提供已知说话人名单以提升标注准确度
+- 适合访谈、会议与字幕底稿
+```
+
+---
+
 ## 🔱 DeepSeek Harness 插件
 
 DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架构的 Agent Harness。
@@ -3424,7 +4965,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | deepseek-ai（⭐ 264k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 万物皆插件的开源 Agent Harness，Web UI / 桌面端 / CLI 三种形态，插件生态的底座 |
-| **最新版本** | `dsh-v0.2.3-alpha.4`（tag，最新提交 2026-12-05） |
+| **最新版本** | `dsh-v0.3.0-rc.1`（tag，最新提交 2026-12-12） |
 
 **安装指令：**
 
@@ -3450,7 +4991,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | dsh-market（⭐ 9.3k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | DSH 内置可视化插件市场：搜索、分类、一键安装升级，附带主题切换 |
-| **最新版本** | `v1.86.1`（2026-12-04） |
+| **最新版本** | `v1.88.1`（2026-12-12） |
 
 **安装指令：**
 
@@ -3474,7 +5015,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | awesome-dsh-plugin（⭐ 21.1k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 社区维护的 DSH 插件精选清单，按 AGI/UI/记忆/工具/通知等 24 类整理 |
-| **最新版本** | 默认分支（最新提交 2026-12-07，无 tag） |
+| **最新版本** | 默认分支（最新提交 2026-12-13，无 tag） |
 
 **安装指令：**
 
@@ -3498,7 +5039,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | bowenliang123（⭐ 1.3k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 上下文可视化与管理：组成、统计、演进、压缩、剪枝一目了然 |
-| **最新版本** | `v0.91.1`（2026-12-08） |
+| **最新版本** | `v0.94.1`（2026-12-12） |
 
 **安装指令：**
 
@@ -3522,7 +5063,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | omdsh-dev（⭐ 3.4k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 可扩展侧边栏底座：文件编辑/终端/侧边对话/Git/子代理页面，第三方可注册新页面 |
-| **最新版本** | `v0.33.0`（2026-11-24） |
+| **最新版本** | `v0.35.1`（2026-12-13） |
 
 **安装指令：**
 
@@ -3546,7 +5087,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | liustack（⭐ 3.9k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 给纯文本模型外挂视觉：粘贴图片输出 OCR、版面与语义的结构化 JSON |
-| **最新版本** | `v3.27.6`（2026-11-24） |
+| **最新版本** | `v3.28.1`（2026-12-08） |
 
 **安装指令：**
 
@@ -3569,7 +5110,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | ysr666（⭐ 1.1k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 文本模型的「眼睛」：免费视觉链 + 像素级工具（问答/定位/裁剪/OCR/抠图） |
-| **最新版本** | `v3.5.0`（2026-11-28） |
+| **最新版本** | `v3.6.1`（2026-12-11） |
 
 **安装指令：**
 
@@ -3616,7 +5157,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | NanmiCoder（⭐ 1.5k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 给 DSH 加 Agent 团队：多角色并行协作、任务分派与结果汇总 |
-| **最新版本** | `v0.1.32`（2026-12-01） |
+| **最新版本** | `v0.1.33`（2026-12-09） |
 
 **安装指令：**
 
@@ -3641,7 +5182,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | xmanrui（⭐ 1.2k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 扫码/凭据把飞书、微信、钉钉、QQ、Slack、Telegram 等 9 个 IM 接进 DSH |
-| **最新版本** | `v5.12.0`（2026-12-05） |
+| **最新版本** | `v5.14.0`（2026-12-13） |
 
 **安装指令：**
 
@@ -3688,7 +5229,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | dream-num（⭐ 303） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 把表格/文档/幻灯片/多维表搬进 DSH，产出 xlsx/docx/pptx 并支持多 Agent 协作 |
-| **最新版本** | `v0.6.3`（2026-12-07） |
+| **最新版本** | `v0.7.0`（2026-12-11） |
 
 **安装指令：**
 
@@ -3786,7 +5327,7 @@ npm 名与 github: 源二选一，不要混装；桌面端使用 desktop profile
 | **来源** | anywhere-labs（⭐ 33.6k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 为 DSH 插件生态打造的桌面端，桌面本身也是插件，内置插件市场 |
-| **最新版本** | `v2.0.24-next`（2026-11-18） |
+| **最新版本** | `v2.0.27-next`（2026-12-12） |
 
 **安装指令：**
 
@@ -3923,7 +5464,7 @@ plugin_manager install_bundle
 | **来源** | phoenixlucky |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 可选 Bundle：在 Web/桌面 profile 管理 MCP 服务器、Chrome 连接与记忆设置 |
-| **最新版本** | `v1.3.7`（2026-11-26） |
+| **最新版本** | `v1.3.9`（2026-12-13） |
 
 **安装指令：**
 
@@ -3953,7 +5494,7 @@ npm：https://www.npmjs.com/package/@tinyforge/dsh-mcp-settings
 | **来源** | phoenixlucky |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 可选主题 Bundle：六套壁纸主题 + 配色预览，含 VIP 金色光辉玻璃风格 |
-| **最新版本** | `v1.2.7`（2026-11-21） |
+| **最新版本** | `v1.2.8`（2026-12-12） |
 
 **安装指令：**
 
@@ -4077,7 +5618,7 @@ npm：https://www.npmjs.com/package/@tinyforge/dsh-plugin-manager-wj
 | **来源** | PC2005-cloud（⭐ 5.4k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 住在 DSH 里的透明动画桌宠：100+ 段动画、多开、拖拽物理、工作状态/余额联动，还内置 AI 素材链可自造宠物 |
-| **最新版本** | `v0.4.13`（2026-12-07） |
+| **最新版本** | `v0.4.14`（2026-12-12） |
 
 **安装指令：**
 
@@ -4110,7 +5651,7 @@ npm：https://www.npmjs.com/package/@tinyforge/dsh-plugin-manager-wj
 | **来源** | MichengAI（⭐ 283） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | DSH 归档会话管理器：960px 居中面板统一搜索/收藏/预览/恢复/清理已归档与未归档会话，含空闲清理与孤儿子代理回收 |
-| **最新版本** | `v1.6.0`（2026-12-07） |
+| **最新版本** | `v1.8.2`（2026-12-13） |
 
 **安装指令：**
 
@@ -4144,7 +5685,7 @@ Apache-2.0；社区维护，非 DeepSeek 官方产品。
 | **来源** | ccch1mneyyy（⭐ 8.4k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | DeepSeek Harness 的 Android 客户端：手机本机装 Linux 环境直接跑 DSH，也能远程遥控电脑/服务器上的 DSH |
-| **最新版本** | `v1.7.0`（2026-12-05） |
+| **最新版本** | `v1.8.2`（2026-12-10） |
 
 **安装指令：**
 
@@ -4312,7 +5853,7 @@ npm：https://www.npmjs.com/package/dsh-opencode-patch
 | **来源** | Yu-tao-Li（npm 0.5.7） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 让 DSH Agent 真正操作 Windows 桌面与网页：UIA 读控件、OCR 读屏、后台点击输入、窗口管理，网页走 CDP 不抢鼠标 |
-| **最新版本** | `v0.6.8`（2026-12-07） |
+| **最新版本** | `v0.6.11`（2026-12-12） |
 
 **安装指令：**
 
@@ -4365,6 +5906,14 @@ Web 端：dsh plugin --profile web add dsh-computer-use-win，然后重启 dsh w
 136. awesome-claude-skills — ComposioHQ（⭐ 76.7k），1000+ 生产级 Claude Skill 精选合集
 139. i-have-adhd — ayghri（⭐ 56.3k），重点前置输出（先动作、编号、去寒暄）
 185. zuowang-skill — phoenixlucky，坐忘上下文管理（目标/决定/约束的取舍）
+188. openai-docs — OpenAI 官方（⭐ 29.5k），OpenAI 文档检索（模型/API/Codex，带引用）
+189. skill-creator（OpenAI 版） — OpenAI 官方（⭐ 29.5k），规范创建 Codex Skill
+190. skill-installer — OpenAI 官方（⭐ 29.5k），安装精选/私有仓库 Skill
+191. plugin-creator — OpenAI 官方（⭐ 29.5k），生成 Codex 插件骨架
+192. define-goal — OpenAI 官方（⭐ 29.5k），把模糊想法变成可量化目标
+193. migrate-to-codex — OpenAI 官方（⭐ 29.5k），迁移指令/Skill/Agent/MCP 配置到 Codex
+231. academy-guide — Anthropic 官方（⭐ 207.6k），Claude Academy 课程推荐
+232. discernment-nudge — Anthropic 官方（⭐ 207.6k），实质回答后补辨别追问
 
 【Agent 智能化】
 30. Self-Improving Agent — ClawHub（★ 3.8k），自动记录错误与经验，永久进化
@@ -4390,6 +5939,24 @@ Web 端：dsh plugin --profile web add dsh-computer-use-win，然后重启 dsh w
 182. modern-web-guidance — GoogleChrome（⭐ 7.6k），现代 Web 最佳实践（250 特性 / 203 用例）
 183. chrome-extensions — GoogleChrome（⭐ 7.6k），Chrome 扩展开发（Manifest V3 / API / 上架）
 187. pstack — backnotprop（⭐ 6.4k），Poteto 的严谨工程技能集（poteto-mode + 40+ Skills + 24 原则）
+194. aspnet-core — OpenAI 官方（⭐ 29.5k），ASP.NET Core / Blazor / Minimal API 指南
+195. cli-creator — OpenAI 官方（⭐ 29.5k），从 API 文档生成可组合 CLI
+196. jupyter-notebook — OpenAI 官方（⭐ 29.5k），创建/编辑 Jupyter 笔记本
+197. gh-address-comments — OpenAI 官方（⭐ 29.5k），处理 PR 评审评论
+198. gh-fix-ci — OpenAI 官方（⭐ 29.5k），定位并修复 CI 失败
+199. yeet — OpenAI 官方（⭐ 29.5k），提交推送开 PR 一条龙
+200. chatgpt-apps — OpenAI 官方（⭐ 29.5k），ChatGPT Apps SDK（MCP + Widget UI）
+201. security-best-practices — OpenAI 官方（⭐ 29.5k），Python/JS/Go 安全最佳实践审查
+202. security-threat-model — OpenAI 官方（⭐ 29.5k），仓库威胁建模
+203. security-ownership-map — OpenAI 官方（⭐ 29.5k），安全归属与巴士因子分析
+204. winui-app — OpenAI 官方（⭐ 29.5k），WinUI 3 桌面应用开发
+205. cloudflare-deploy — OpenAI 官方（⭐ 29.5k），部署到 Cloudflare Workers/Pages
+206. netlify-deploy — OpenAI 官方（⭐ 29.5k），Netlify CLI 部署
+207. vercel-deploy — OpenAI 官方（⭐ 29.5k），部署到 Vercel
+208. render-deploy — OpenAI 官方（⭐ 29.5k），部署到 Render（render.yaml）
+233. claude-api — Anthropic 官方（⭐ 207.6k），Claude API / SDK 参考
+234. mcp-builder — Anthropic 官方（⭐ 207.6k），构建 MCP server
+235. webapp-testing — Anthropic 官方（⭐ 207.6k），Playwright 测本地 Web 应用
 
 【前端与设计】
 5. Frontend Design — Anthropic 官方，去 AI 感设计
@@ -4409,6 +5976,17 @@ Web 端：dsh plugin --profile web add dsh-computer-use-win，然后重启 dsh w
 167. diagram-design — cathrynlavery（⭐ 62.1k），45 种编辑级图表（单文件 HTML + SVG，可品牌化）
 169. ai-design-skills — elayadesign（⭐ 11.2k），从零搭落地页（结构/文案/视觉系统）
 170. MotionSites Web Builder — Motionsites-AI（⭐ 903），电影级落地页（示例/媒体架/技法配方）
+209. figma — OpenAI 官方（⭐ 29.5k），Figma MCP 读设计与转代码
+210. figma-use — OpenAI 官方（⭐ 29.5k），use_figma 前置画布读写
+211. figma-create-new-file — OpenAI 官方（⭐ 29.5k），新建 Figma / FigJam 文件
+212. figma-implement-design — OpenAI 官方（⭐ 29.5k），Figma 设计 1:1 落地代码
+213. figma-generate-design — OpenAI 官方（⭐ 29.5k），代码页面写进 Figma
+214. figma-generate-library — OpenAI 官方（⭐ 29.5k），从代码库搭 Figma 设计系统
+215. figma-code-connect-components — OpenAI 官方（⭐ 29.5k），Figma 组件映射到代码组件
+216. figma-create-design-system-rules — OpenAI 官方（⭐ 29.5k），生成项目设计系统规则
+236. brand-guidelines — Anthropic 官方（⭐ 207.6k），Anthropic 品牌视觉规范
+237. theme-factory — Anthropic 官方（⭐ 207.6k），产物主题工厂（10 套预设）
+238. web-artifacts-builder — Anthropic 官方（⭐ 207.6k），复杂 HTML artifact 构建
 
 【内容创作】
 7. baoyu-skills — JimLiu（⭐ 25.6k），20 个视觉设计 Skill
@@ -4422,6 +6000,11 @@ Web 端：dsh plugin --profile web add dsh-computer-use-win，然后重启 dsh w
 129. lieflat-less-ai-tone — larashero3-dotcom（⭐ 2.5k），基于 283 万字语料统计的去 AI 味
 137. Character Prompt Studio — joshesye（⭐ 18），人物设计与生图提示词（3397 条词库）
 138. cy-carousel — chengyi-ai（⭐ 129），给一个选题产出封面 + 10 页图文轮播
+217. imagegen — OpenAI 官方（⭐ 29.5k），位图生成/编辑
+218. hatch-pet — OpenAI 官方（⭐ 29.5k），生成 Codex 动画宠物精灵图
+239. algorithmic-art — Anthropic 官方（⭐ 207.6k），p5.js 生成艺术
+240. canvas-design — Anthropic 官方（⭐ 207.6k），PNG/PDF 海报与视觉设计
+241. slack-gif-creator — Anthropic 官方（⭐ 207.6k），Slack 动图 GIF 制作
 
 【文档处理】
 8. NotebookLM Skill — ⭐ 19.1k，打通 Agent 与 NotebookLM
@@ -4432,6 +6015,17 @@ Web 端：dsh plugin --profile web add dsh-computer-use-win，然后重启 dsh w
 94. MarkItDown — Microsoft，PDF/Office/HTML/图片批量转 Markdown
 108. ocr-and-documents — ⚠️ 已失效（官方已移除，OCR 并入 pdf Skill）
 109. document-to-action-items — Hermes Agent 官方内置，文档转带引用的行动项
+219. pdf（OpenAI 版） — OpenAI 官方（⭐ 29.5k），PDF 渲染检查 + 生成/提取
+220. notion-knowledge-capture — OpenAI 官方（⭐ 29.5k），对话沉淀成 Notion 页面
+221. notion-research-documentation — OpenAI 官方（⭐ 29.5k），Notion 跨库研究成稿
+222. notion-spec-to-implementation — OpenAI 官方（⭐ 29.5k），规格转任务与进度
+223. notion-meeting-intelligence — OpenAI 官方（⭐ 29.5k），会议材料准备
+242. doc-coauthoring — Anthropic 官方（⭐ 207.6k），结构化文档共创
+243. internal-comms — Anthropic 官方（⭐ 207.6k），内部沟通写作
+244. docx（Anthropic 版） — Anthropic 官方（⭐ 207.6k），Claude 官方 Word 处理
+245. pdf（Anthropic 版） — Anthropic 官方（⭐ 207.6k），Claude 官方 PDF 处理
+246. pptx — Anthropic 官方（⭐ 207.6k），Claude 官方 PPT 处理
+247. xlsx — Anthropic 官方（⭐ 207.6k），Claude 官方表格处理
 
 【视频制作】
 14. HyperFrames — 用 HTML/动画一键生成动效视频
@@ -4480,6 +6074,8 @@ Web 端：dsh plugin --profile web add dsh-computer-use-win，然后重启 dsh w
 47. Apple Reminders — ClawHub（★ 54），管理 Apple 提醒事项
 48. CalDAV Calendar — ClawHub（★ 242），同步查询日历
 118. meeting-action-items — Hermes Agent 官方内置，会议纪要转行动项
+224. linear — OpenAI 官方（⭐ 29.5k），Linear issue/项目工作流
+225. sentry — OpenAI 官方（⭐ 29.5k），Sentry 错误与健康查询
 
 【搜索与浏览】
 49. Multi Search Engine — ClawHub（★ 727），16 个搜索引擎集成
@@ -4490,6 +6086,8 @@ Web 端：dsh plugin --profile web add dsh-computer-use-win，然后重启 dsh w
 104. browser — browserbase（⭐ 3.7k），最强浏览器自动化（CAPTCHA/住宅代理）
 107. arxiv — Hermes Agent 官方内置，arXiv 论文搜索
 141. last30days — mvanhorn（⭐ 63.9k），跨平台近 30 天舆情调研
+226. playwright — OpenAI 官方（⭐ 29.5k），终端驱动真实浏览器
+227. playwright-interactive — OpenAI 官方（⭐ 29.5k），长连接交互式 UI 调试
 
 【数据采集与爬虫】
 82. Agent-Reach — Panniantong，全网情报一键抓取+总结
@@ -4510,6 +6108,7 @@ Web 端：dsh plugin --profile web add dsh-computer-use-win，然后重启 dsh w
 95. scrcpy — Genymobile（⭐ 149k），电脑远程操控安卓手机
 119. computer-use — Hermes Agent 官方内置，后台桌面操控不抢焦点
 140. claude-hud — jarrodwatts（⭐ 28.4k），Claude Code 实时状态 HUD 插件
+228. screenshot — OpenAI 官方（⭐ 29.5k），系统级截图
 
 【生活与媒体】
 60. Weather — ClawHub（★ 417），天气查询
@@ -4528,6 +6127,8 @@ Web 端：dsh plugin --profile web add dsh-computer-use-win，然后重启 dsh w
 123. findmy — Hermes Agent 官方内置，FindMy 定位设备/AirTag
 124. imessage — Hermes Agent 官方内置，macOS 收发 iMessage
 125. gif-search — Hermes Agent 官方内置，Tenor GIF 搜索下载
+229. speech — OpenAI 官方（⭐ 29.5k），OpenAI TTS 语音合成
+230. transcribe — OpenAI 官方（⭐ 29.5k），音视频转写（说话人分离）
 
 【DeepSeek Harness 插件】
 145. DeepSeek Harness（DSH 本体）— deepseek-ai（⭐ 264k），万物皆插件的开源 Agent Harness

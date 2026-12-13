@@ -4,65 +4,69 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The AI King — AI Agent Skill / 插件 / LSP 索引</title>
-  <link rel="stylesheet" href="css/style.css?v=13">
+  <link rel="icon" href="crown.svg">
+  <link rel="stylesheet" href="css/style.css?v=14">
 </head>
 <body>
   <header class="header">
     <div class="container">
-      <button id="langToggle" class="lang-toggle" type="button" aria-label="Switch language">EN</button>
-      <h1>👑 The AI King</h1>
-      <p class="subtitle" id="subtitle">收集热门且好用的 AI Agent Skill、插件与 LSP，指导各种 AI Agent 快速一键安装配置</p>
-      <p class="meta" id="metaLine"></p>
+      <a class="brand" href="./"><img src="crown.svg" alt="" width="38" height="38">The AI King</a>
+      <a class="github" href="https://github.com/phoenixlucky/theAIKing" aria-label="GitHub" target="_blank" rel="noopener">
+        <span data-icon="github"></span><span class="github-label">GitHub</span><span data-icon="arrow"></span>
+      </a>
+      <span class="divider"></span>
+      <button id="langToggle" type="button"><span data-icon="globe"></span><span>EN</span></button>
+      <button id="themeToggle" type="button"></button>
     </div>
   </header>
 
   <main class="container">
-    <!-- Controls: Filter + Search -->
-    <section class="controls">
-      <div class="filter-panel">
-        <div class="filter-panel-head">
-          <div class="filter-title">
-            <span class="filter-kicker" id="filterKicker">分类筛选</span>
-            <span class="filter-sub" id="filterSummary"></span>
-          </div>
-          <div class="search-bar">
-            <input type="text" id="searchInput" placeholder="搜索技能名称或描述…" autocomplete="off">
-          </div>
-        </div>
-        <div class="filter-bar" id="filterBar" role="group" aria-label="技能分类筛选"></div>
+    <section class="hero">
+      <img class="landscape" src="kingdom.png" width="520" height="100" alt="">
+      <div class="intro">
+        <h1>AI Agent <span id="headline">技能库</span></h1>
+        <p id="subtitle"></p>
+        <div id="metaLine"></div>
       </div>
     </section>
 
-    <!-- Stats bar -->
-    <section class="stats-bar">
-      <span><span id="selectedLabel">已选</span> <strong id="selectedCount">0</strong> <span id="itemUnit">项</span></span>
-      <button class="btn btn-secondary" id="selectAllBtn">✅ 全选</button>
-      <button class="btn btn-primary" id="generateBtn">📋 生成安装指令</button>
-      <button class="btn btn-secondary" id="clearBtn">清除选择</button>
-    </section>
+    <div class="catalog">
+      <aside class="sidebar">
+        <h2><span data-icon="categories"></span><span id="filterKicker"></span></h2>
+        <button id="filterToggle" aria-controls="filterBar" aria-expanded="false"></button>
+        <div id="filterBar" role="group"></div>
+      </aside>
 
-    <!-- Install instructions output -->
-    <section class="output-section" id="outputSection" style="display:none;">
-      <h2 id="outputTitle">📋 安装指令</h2>
-      <p class="output-hint" id="outputHint">将下方内容直接提供给 AI Agent：</p>
-      <textarea id="outputText" readonly rows="12"></textarea>
-      <button class="btn btn-primary" id="copyBtn">📄 复制到剪贴板</button>
-    </section>
-
-    <!-- Skill cards grid -->
-    <section class="skills-grid" id="skillsGrid">
-      <!-- Rendered by JS -->
-    </section>
+      <div class="results">
+        <section class="controls">
+          <label class="search-bar">
+            <span data-icon="search"></span>
+            <input type="search" id="searchInput" autocomplete="off" aria-keyshortcuts="/">
+            <kbd>/</kbd>
+          </label>
+          <div class="actions">
+            <button id="selectAllBtn" type="button" aria-pressed="false"></button>
+            <span class="divider"></span>
+            <span class="stats" role="status"><span id="selectedLabel"></span> <strong id="selectedCount">0</strong> <span id="itemUnit"></span></span>
+            <button id="clearBtn" type="button" hidden><span data-icon="close"></span></button>
+            <button class="primary" id="generateBtn" type="button"><span data-icon="terminal"></span><span></span></button>
+          </div>
+        </section>
+        <section class="skills-grid" id="skillsGrid"></section>
+      </div>
+    </div>
   </main>
 
-  <footer class="footer">
-    <div class="container">
-      <p id="footerText">由 <a href="https://github.com/phoenixlucky/theAIKing" target="_blank">theAIKing</a> 项目维护 · 欢迎提交 Issue 和 PR</p>
-    </div>
-  </footer>
+  <dialog id="outputSection" aria-labelledby="outputTitle">
+    <form method="dialog"><h2 id="outputTitle"></h2><button id="closeBtn"><span data-icon="close"></span></button></form>
+    <label for="outputText" id="outputHint"></label>
+    <textarea id="outputText" readonly rows="12"></textarea>
+    <button class="primary" id="copyBtn"><span data-icon="copy"></span><span></span></button>
+    <div role="status" id="copyStatus"></div>
+  </dialog>
 
-  <div class="toast" id="toast"></div>
-
-  <script src="js/script.js?v=0dced0e5"></script>
+  <footer id="footerText"></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/script.js?v=bd07c9df"></script>
 </body>
 </html>
