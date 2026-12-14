@@ -134,20 +134,25 @@ fs.mkdirSync(path.dirname(outPath), { recursive: true });
 const json = JSON.stringify(out, null, 2) + '\n';
 fs.writeFileSync(outPath, json, 'utf8');
 
-// ---- 缓存版本号：用内容哈希自动更新 ?v=，json 变了就自动失效缓存 ----
+// ---- 缓存版本号：用内容哈希自动更新 ?v=，json 或脚本变了就自动失效缓存 ----
 const hash = crypto.createHash('sha1').update(json).digest('hex').slice(0, 8);
+// script.js 的 ?v= 同时吃进脚本内容，改脚本也能让浏览器缓存失效
+let jsHash = hash;
+try {
+  jsHash = crypto.createHash('sha1').update(fs.readFileSync(scriptPath)).update(json).digest('hex').slice(0, 8);
+} catch { /* 脚本不存在时退回 json 哈希 */ }
 const bumps = [
-  [scriptPath, /(data\/skills\.json\?v=)[^'"]+/],
-  [htmlPath, /(js\/script\.js\?v=)[^'"]+/],
+  [scriptPath, /(data\/skills\.json\?v=)[^'"]+/, hash],
+  [htmlPath, /(js\/script\.js\?v=)[^'"]+/, jsHash],
 ];
-for (const [file, re] of bumps) {
+for (const [file, re, ver] of bumps) {
   try {
     const src = fs.readFileSync(file, 'utf8');
-    const next = src.replace(re, `$1${hash}`);
+    const next = src.replace(re, `$1${ver}`);
     if (next !== src) fs.writeFileSync(file, next, 'utf8');
   } catch { /* 文件不存在时跳过 */ }
 }
-console.log(`cache: ?v=${hash}`);
+console.log(`cache: skills?v=${hash} script?v=${jsHash}`);
 
 // ---- 摘要 ----
 const prevIds = new Set((seed.skills ?? []).map((s) => s.id));

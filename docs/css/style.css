@@ -249,7 +249,7 @@ h3 { font-size: 18px; line-height: 1.35; margin: 15px 0 7px; letter-spacing: -.0
   font-weight: 500;
 }
 .dark .skill-cat { color: color-mix(in srgb, var(--cat) 38%, white); background: color-mix(in srgb, var(--cat) 22%, var(--panel)); }
-.skill-repo { gap: 5px; min-height: 26px; }
+.skill-repo { gap: 5px; min-height: 26px; white-space: nowrap; flex-shrink: 0; }
 .skill-repo svg:last-child { width: 13px; height: 13px; }
 .skill-npm, .lsp-install { padding: 7px 10px; background: var(--bg); border-radius: 8px; color: var(--body); margin-bottom: 14px; font-size: 13px; }
 .skill-npm { justify-content: space-between; gap: 6px; }

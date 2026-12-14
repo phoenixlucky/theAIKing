@@ -6,6 +6,9 @@
   // 当前 Reasonix 编译器已安装的 Skill（对应 skills.json 的 id）
   const REASONIX_INSTALLED_IDS = new Set([5, 9, 11, 20, 21, 22, 23, 24, 36, 84, 100]);
   const INSTALLED_CAT = 'installed';
+  const SKILLS_CAT = 'skills';   // 纯技能（不含插件）
+  const PLUGINS_CAT = 'plugins'; // 插件（当前即 DeepSeek Harness 插件）
+  const DSH_CAT = 'dsh';         // 插件对应的数据分类 id
   const LSP_CAT = 'lsp';
 
   // ---- i18n ----
@@ -39,7 +42,8 @@
       light: '切换到浅色模式',
       close: '关闭',
       filterAria: '技能分类筛选',
-      all: '技能与插件',
+      skillsOnly: '技能',
+      pluginsOnly: '插件',
       reasonix: 'Reasonix 推荐',
       lspFilter: '语言服务器 LSP',
       selectedLabel: '已选',
@@ -83,7 +87,8 @@
       light: 'Use light theme',
       close: 'Close',
       filterAria: 'Filter by category',
-      all: 'Skills & plugins',
+      skillsOnly: 'Skills',
+      pluginsOnly: 'Plugins',
       reasonix: 'Reasonix picks',
       lspFilter: 'Language servers',
       selectedLabel: 'Selected',
@@ -133,7 +138,7 @@
   let data = null;            // { total, categories, skills }
   let lspData = null;         // { total, items }
   const selected = new Set(); // 's<id>' / 'l<id>'
-  let currentCat = 'all';
+  let currentCat = SKILLS_CAT;
 
   const keyOf = (type, id) => `${type}${id}`;
 
@@ -243,6 +248,8 @@
     trend: 'M3 18 10 11l4 4 8-9M15 6h7v7',
   };
   paths.automation = paths.lsp;
+  paths.skills = paths.basic;
+  paths.plugins = paths.dsh;
   function icon(name) {
     const solid = ['github', 'crown', 'star'].includes(name);
     return `<svg viewBox="0 0 24 24" aria-hidden="true" fill="${solid ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="${solid ? 0 : 1.8}" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[name] || paths.basic}"/></svg>`;
@@ -327,11 +334,12 @@
         ${icon(id)}<span>${label}</span><span class="filter-count">${count}</span>
       </button>`;
     }
-    filterBar.innerHTML = filter('all', t('all'), data.total)
+    filterBar.innerHTML = filter(SKILLS_CAT, t('skillsOnly'), skillCount)
+      + filter(PLUGINS_CAT, t('pluginsOnly'), pluginCount)
       + filter(INSTALLED_CAT, t('reasonix'), installedCount)
       + filter(LSP_CAT, t('lspFilter'), lspData.total)
       + '<hr>'
-      + cats.map(c => filter(c.id, catLabel(c), counts[c.id])).join('');
+      + cats.filter(c => c.id !== DSH_CAT).map(c => filter(c.id, catLabel(c), counts[c.id])).join('');
   }
 
   // ---- Visible items for the current filter + search ----
@@ -352,7 +360,11 @@
     let skills = data.skills;
     if (currentCat === INSTALLED_CAT) {
       skills = skills.filter(s => REASONIX_INSTALLED_IDS.has(s.id));
-    } else if (currentCat !== 'all') {
+    } else if (currentCat === PLUGINS_CAT) {
+      skills = skills.filter(s => s.cat === DSH_CAT);
+    } else if (currentCat === SKILLS_CAT) {
+      skills = skills.filter(s => s.cat !== DSH_CAT);
+    } else {
       skills = skills.filter(s => s.cat === currentCat);
     }
     if (keyword) {
