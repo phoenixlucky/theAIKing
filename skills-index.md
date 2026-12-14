@@ -1,8 +1,8 @@
 ---
 title:   "The AI King — AI 一键安装索引"
 version: "2.0"
-updated: "2026-12-13"
-total:   245
+updated: "2026-12-14"
+total:   261
 ---
 
 # 🎯 The AI King — AI 一键安装索引
@@ -598,7 +598,7 @@ Hal Stack 系列成员。
 | **来源** | topoteretes（⭐ 30.4k） |
 | **分类** | Agent 智能化 |
 | **一句话** | 开源 AI Agent 长期记忆平台：自托管知识图谱引擎，跨会话持久上下文 |
-| **最新版本** | `v1.6.12`（2026-12-04） |
+| **最新版本** | `v1.6.13`（2026-12-13） |
 
 **安装指令：**
 
@@ -855,7 +855,7 @@ Hal Stack 系列成员。
 | **来源** | Graphify-Labs（⭐ 125k，YC S26） |
 | **分类** | 开发与编码 |
 | **一句话** | 把代码、文档、SQL、配置、PDF 变成可查询知识图谱：本地确定性 AST 解析，每条边可解释，无需向量库 |
-| **最新版本** | `v0.9.129`（2026-12-09） |
+| **最新版本** | `v0.9.130`（2026-12-13） |
 
 **安装指令：**
 
@@ -1532,19 +1532,24 @@ UI 设计规范、视觉风格与动效，告别 AI 味界面。
 
 | 字段 | 值 |
 |------|-----|
-| **来源** | Leonxlnx（⭐ 84k） |
+| **来源** | Leonxlnx（⭐ 129k） |
 | **分类** | 前端与设计 |
-| **一句话** | 反模板化前端设计框架：让 AI 生成有品味的 UI，告别千篇一律的「AI 味」界面 |
+| **一句话** | 反模板化前端设计框架：先做艺术指导与参考图，再用浏览器自检，产出真正有品味的 UI 而不是千篇一律的 AI 页面 |
 | **最新版本** | `v2.5.1`（2026-11-07） |
 
 **安装指令：**
 
 ```
 安装 taste-skill Skill。
-来源：https://github.com/Leonxlnx/taste-skill（⭐ 84k）
-安装方式：npx skills add https://github.com/Leonxlnx/taste-skill
-安装后，Agent 增强布局/排版/动效/间距设计能力，支持多种设计风格（简约/工业/高端/暗黑等）
-和图像生成技能（网页排版、移动端、品牌套件），配合 Cursor / Claude Code / Codex 使用。
+来源：https://github.com/Leonxlnx/taste-skill（⭐ 129k）
+安装方式（任选）：
+- npx skills add Leonxlnx/taste-skill
+- Claude Code：/plugin marketplace add Leonxlnx/taste-skill
+安装后，Agent 获得「品味」而不是模板：
+- 先定艺术方向、收集参考图，再动手写界面，告别 slug / 通用 AI 落地页
+- 内置设计系统与反套路规则（library + references）
+- 出片前用浏览器自检实际渲染效果，发现问题就地修
+- 技能目录 skills/taste-skill，配合 Cursor / Claude Code / Codex 使用
 ```
 
 ---
@@ -1713,7 +1718,7 @@ HTML/CSS 设计系统，做出高质感前端。
 | **来源** | pbakaus / Paul Bakaus（⭐ 78.9k） |
 | **分类** | 前端与设计 |
 | **一句话** | 让 AI 编码 Agent 更懂设计的技能：1 个 skill + 24 个命令 + 实时浏览器迭代 + 59 条确定性检测规则 |
-| **最新版本** | `engine-v0.1.47`（2026-12-13） |
+| **最新版本** | `engine-v0.1.49`（2026-12-13） |
 
 **安装指令：**
 
@@ -1742,7 +1747,7 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 | **来源** | emilkowalski（⭐ 45k） |
 | **分类** | 前端与设计 |
 | **一句话** | Vercel/Linear 设计工程师 Emil Kowalski 的界面与动画技能包：让 Agent 选对缓动/时长/属性，做出「顺滑」的交互 |
-| **最新版本** | 默认分支（最新提交 2026-12-10，无 tag） |
+| **最新版本** | 默认分支（最新提交 2026-12-13，无 tag） |
 
 **安装指令：**
 
@@ -1796,7 +1801,7 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 | **来源** | cathrynlavery（⭐ 62.1k） |
 | **分类** | 前端与设计 |
 | **一句话** | 45 种编辑级图表：一句话让 Agent 产出单文件 HTML + SVG（架构/时序/ER/象限/桑基/甘特等），可拉取网站配色字体做品牌化 |
-| **最新版本** | 默认分支（最新提交 2026-12-12，无 tag） |
+| **最新版本** | 默认分支（最新提交 2026-12-13，无 tag） |
 
 **安装指令：**
 
@@ -2165,6 +2170,301 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 - 支持状态管理、路由与多组件组合
 - 适合仪表盘、交互工具、多步骤流程
 - 简单单文件 HTML/JSX 不必用它，避免过度工程
+```
+
+---
+
+### 252 — ui-skills-root（UI 技能路由层）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | ibelick（⭐ 3.2k） |
+| **分类** | 前端与设计 |
+| **一句话** | UI 工作前的路由层：按任务挑出最小够用的那几支 UI Skill，避免一次灌满上下文 |
+| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
+
+**安装指令：**
+
+```
+安装 ui-skills-root Skill。
+来源：https://github.com/ibelick/skills/tree/main/skills/ui-skills-root（⭐ 3.2k）
+安装方式：npx skills add ibelick/skills（交互里勾选 ui-skills-root；或只复制该目录）
+在线说明：https://www.ui-skills.com/skills/ibelick/ui-skills-root
+
+安装后，做任何 UI 相关任务前先走这一层：npx ui-skills start 会展示路由技能，
+它会判断当前任务该用 baseline-ui / improve-ui / extract-taste / device-frames 中的哪一支，
+只加载必要上下文。MIT。
+```
+
+---
+
+### 253 — baseline-ui（UI 去味基线）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | ibelick（⭐ 3.2k） |
+| **分类** | 前端与设计 |
+| **一句话** | 一次快速清理把 AI 味 UI 拉回基线：间距、层级、排版与细碎布局问题 |
+| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
+
+**安装指令：**
+
+```
+安装 baseline-ui Skill。
+来源：https://github.com/ibelick/skills/tree/main/skills/baseline-ui（⭐ 3.2k）
+安装方式：npx skills add ibelick/skills（交互里勾选 baseline-ui；或只复制该目录）
+在线说明：https://www.ui-skills.com/skills/ibelick/baseline-ui
+
+安装后，输入 /baseline-ui 即对当前对话里的 UI 工作套用一套硬性基线约束：
+间距尺度、层级关系、字号与行高、常见布局瑕疵一次性收敛，适合「先快速打磨一遍」的场景。
+```
+
+---
+
+### 254 — improve-ui（UI 审计与实施计划）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | ibelick（⭐ 3.2k） |
+| **分类** | 前端与设计 |
+| **一句话** | 只读审计现有界面，找出有据可查的 UI 问题并写成自包含实施方案，交给另一个 Agent 执行 |
+| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
+
+**安装指令：**
+
+```
+安装 improve-ui Skill。
+来源：https://github.com/ibelick/skills/tree/main/skills/improve-ui（⭐ 3.2k）
+安装方式：npx skills add ibelick/skills（交互里勾选 improve-ui；或只复制该目录）
+在线说明：https://www.ui-skills.com/skills/ibelick/improve-ui
+
+安装后，Agent 用产品自身的设计证据（token/组件/规则）当基准做体检：
+- 严格只读：不改源码、不装依赖、不提交，只允许在 design-plans/ 下写文件
+- 每条问题都要有证据支撑，没有证据就不报
+- 只为你选中的问题写实现计划，由执行方 Agent 落地，保留产品原有身份
+适合设计系统漂移排查与设计交接。
+```
+
+---
+
+### 255 — create-design-md（生成 DESIGN.md）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | ibelick（⭐ 3.2k） |
+| **分类** | 前端与设计 |
+| **一句话** | 从现有产品仓库或公开网站提炼出 DESIGN.md：设计语言、token 与规范，给 Agent 持久 UI 上下文 |
+| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
+
+**安装指令：**
+
+```
+安装 create-design-md Skill。
+来源：https://github.com/ibelick/skills/tree/main/skills/create-design-md（⭐ 3.2k）
+安装方式：npx skills add ibelick/skills（交互里勾选 create-design-md；或只复制该目录）
+在线说明：https://www.ui-skills.com/skills/ibelick/create-design-md
+
+安装后，Agent 只写 DESIGN.md 一个文件（不动产品源码/依赖/配置）：
+- 记录支配界面的设计语言，而不是把扫到的每个值都抄一遍
+- 按固定格式契约输出，不自己发明 schema
+- 不把实现里的偶然写法当成设计决策
+适合「让 Agent 长期懂这套 UI」和接手陌生设计系统。
+```
+
+---
+
+### 256 — component-canvas（组件画布）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | ibelick（⭐ 3.2k） |
+| **分类** | 前端与设计 |
+| **一句话** | 全屏可缩放画布，按真实行为展示项目已有组件与各种变体，只包裹不改动 |
+| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
+
+**安装指令：**
+
+```
+安装 component-canvas Skill。
+来源：https://github.com/ibelick/skills/tree/main/skills/component-canvas（⭐ 3.2k）
+安装方式：npx skills add ibelick/skills（交互里勾选 component-canvas；或只复制该目录）
+在线说明：https://www.ui-skills.com/skills/ibelick/component-canvas
+
+安装后，Agent 搭一块可平移缩放的全屏画布，把项目里真实组件摆上去对比：
+- 熔断规则：不许为画布改组件源码/导出/样式/hook，组件不许反向依赖画布代码
+- 不 patch 库、不改渲染后的 DOM 或 portal 根
+- 只展示你点名的组件；加组件、装依赖、公开画布都要先问
+```
+
+---
+
+### 257 — create-canvas（自由探索画布）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | ibelick（⭐ 3.2k） |
+| **分类** | 前端与设计 |
+| **一句话** | 用对话搭一块自由画布，用来探索、对比、迭代任何东西（内容写源文件，画布让它活起来） |
+| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
+
+**安装指令：**
+
+```
+安装 create-canvas Skill。
+来源：https://github.com/ibelick/skills/tree/main/skills/create-canvas（⭐ 3.2k）
+安装方式：npx skills add ibelick/skills（交互里勾选 create-canvas；或只复制该目录）
+在线说明：https://www.ui-skills.com/skills/ibelick/create-canvas
+
+安装后，Agent 按项目既有框架、组件、字体、设计 token、主题与权限建画布：
+- 先读仓库规则/路由/组件 API/主题/token/测试，再决定要不要新建
+- 已存在画布时优先复用，不重复造
+- 改范围、加依赖、动共享代码、公开画布前必须先问
+- 隔离性说不清就先问，绝不挂不安全的预览
+```
+
+---
+
+### 258 — extract-taste（提取设计品味画布）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | ibelick（⭐ 3.2k） |
+| **分类** | 前端与设计 |
+| **一句话** | 把任意视觉参考（网站/图片/视频/App/PDF）拆成用真实代码重建的「品味画布」：配色、字体、字号阶梯、标志性瞬间 |
+| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
+
+**安装指令：**
+
+```
+安装 extract-taste Skill。
+来源：https://github.com/ibelick/skills/tree/main/skills/extract-taste（⭐ 3.2k）
+安装方式：npx skills add ibelick/skills（交互里勾选 extract-taste；或只复制该目录）
+在线说明：https://www.ui-skills.com/skills/ibelick/extract-taste
+
+安装后，Agent 一源一画布（taste/<source-slug>/index.html）：
+- 提取调色板、字体与字号阶梯、标志性瞬间，再把关键元素用真实代码重建并实测
+- 输出可在线浏览、可编辑的画布，另出一件把这份品味带去新场景的作品
+- 适合「照着某站/某图的感觉做」「in the style of」，或用已有的 taste/ 画布继续施工
+```
+
+---
+
+### 259 — refine-taste（品味画布迭代）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | ibelick（⭐ 3.2k） |
+| **分类** | 前端与设计 |
+| **一句话** | 一次次把品味画布推近原图：逐块比对找差距最大的先修，存成 v2、v3，画布上的评论驱动下一版 |
+| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
+
+**安装指令：**
+
+```
+安装 refine-taste Skill。
+来源：https://github.com/ibelick/skills/tree/main/skills/refine-taste（⭐ 3.2k）
+安装方式：npx skills add ibelick/skills（交互里勾选 refine-taste；或只复制该目录）
+在线说明：https://www.ui-skills.com/skills/ibelick/refine-taste
+
+安装后（前置依赖：extract-taste）：
+- 每轮拿画布每块与原图逐块对比，先修差距最大的一处，另存 v2/v3…
+- 旧版本永不覆盖，index.html 是版本查看器（‹ ›），?v=1 回到原始
+- 你在画布上留的评论会决定下一版改什么
+```
+
+---
+
+### 260 — fixing-accessibility（无障碍修复）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | ibelick（⭐ 3.2k） |
+| **分类** | 前端与设计 |
+| **一句话** | 审计并修复 HTML 无障碍问题：ARIA 标签、键盘导航、焦点管理、对比度、表单报错 |
+| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
+
+**安装指令：**
+
+```
+安装 fixing-accessibility Skill。
+来源：https://github.com/ibelick/skills/tree/main/skills/fixing-accessibility（⭐ 3.2k）
+安装方式：npx skills add ibelick/skills（交互里勾选 fixing-accessibility；或只复制该目录）
+在线说明：https://www.ui-skills.com/skills/ibelick/fixing-accessibility
+
+安装后，输入 /fixing-accessibility 即对当前对话里的 UI 套用无障碍约束：
+新增交互控件、表单、对话框时顺手合规，或按 WCAG 做一次通审。
+```
+
+---
+
+### 261 — fixing-metadata（SEO 与元数据修复）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | ibelick（⭐ 3.2k） |
+| **分类** | 前端与设计 |
+| **一句话** | 审计并修复页面元数据：标题、描述、canonical、Open Graph、Twitter Card、favicon、JSON-LD 与 robots |
+| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
+
+**安装指令：**
+
+```
+安装 fixing-metadata Skill。
+来源：https://github.com/ibelick/skills/tree/main/skills/fixing-metadata（⭐ 3.2k）
+安装方式：npx skills add ibelick/skills（交互里勾选 fixing-metadata；或只复制该目录）
+在线说明：https://www.ui-skills.com/skills/ibelick/fixing-metadata
+
+安装后，Agent 按工作流逐页体检：找出缺失/错误的 title、description、canonical、OG 标签，
+补齐社交分享预览、结构化数据与 robots 指令。适合新页面上线前过一遍或修烂掉的分享卡片。
+```
+
+---
+
+### 262 — fixing-motion-performance（动画性能修复）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | ibelick（⭐ 3.2k） |
+| **分类** | 前端与设计 |
+| **一句话** | 审计并修复动画性能：布局抖动、合成层属性、滚动联动动画与模糊效果导致的掉帧 |
+| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
+
+**安装指令：**
+
+```
+安装 fixing-motion-performance Skill。
+来源：https://github.com/ibelick/skills/tree/main/skills/fixing-motion-performance（⭐ 3.2k）
+安装方式：npx skills add ibelick/skills（交互里勾选 fixing-motion-performance；或只复制该目录）
+在线说明：https://www.ui-skills.com/skills/ibelick/fixing-motion-performance
+
+安装后，输入 /fixing-motion-performance 即对当前对话的动画工作套用性能约束：
+过渡卡顿、滚动掉帧、模糊开销过大时，按规则定位成因再改（改哪个属性、何时合成层）。
+```
+
+---
+
+### 263 — device-frames（设备外框成片）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | ibelick（⭐ 3.2k） |
+| **分类** | 前端与设计 |
+| **一句话** | 把截图/视频/网页/组件放进手机、折叠屏、平板、手表、笔记本、显示器或浏览器外框，出成品图或成片 |
+| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
+
+**安装指令：**
+
+```
+安装 device-frames Skill。
+来源：https://github.com/ibelick/skills/tree/main/skills/device-frames（⭐ 3.2k）
+安装方式：npx skills add ibelick/skills（交互里勾选 device-frames；或只复制该目录）
+在线说明：https://www.ui-skills.com/skills/ibelick/device-frames
+
+安装后，Agent 按项目工具链产出带设备外框的视觉物料：
+- 设备/朝向/内容/输出格式/背景/尺寸先定清楚，缺关键选择才问
+- 支持图片、视频、录屏与活的 UI 组件（App Store 风格图、发布视频、可交互 mockup）
+- 不假设有外框库、脚本、服务或浏览器：先检查环境，加依赖前先征得同意
+- 与 photographing-software（摄影成片）、filming-software（产品影片）天然搭配
 ```
 
 ---
@@ -3015,7 +3315,7 @@ OCR 提取能力已并入内置 pdf Skill（skills/productivity/pdf，含 pymupd
 | **来源** | heygen-com |
 | **分类** | 视频制作 |
 | **一句话** | 一句话生成动效视频：HTML/CSS/动画制作产品介绍/动态海报/知识视频，输出 MP4 |
-| **最新版本** | `v0.10.40`（2026-12-12） |
+| **最新版本** | `v0.10.42`（2026-12-13） |
 
 **安装指令：**
 
@@ -3368,6 +3668,115 @@ MCP：通过 mcp/server.py 以 stdio 提供；默认 tools/list 只暴露核心 
 - 编排：render（project.json 整片渲染、交付模板、导出 FCPXML/EDL/OTIO）、batch、multicam、verify
 纯本地、无云、无 API Key、工具仅用 Python 标准库；字幕转写可选本地 whisper/Parakeet。
 附带 before/after 演示与 CI 测试（FFmpeg 6.1/7.1/8/9）。MIT。
+```
+
+---
+
+### 248 — video-code-studio（662 视频技能路由 · 逆向反推提示词）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | zhenbai123（⭐ 443） |
+| **分类** | 视频制作 |
+| **一句话** | 全景 AI 编程做视频技能：662 个开源视频技能分类路由 + 参考视频逆向拆解反推提示词 + 零依赖纯代码出片 SOP |
+| **最新版本** | 默认分支（最新提交 2026-12-12，无 tag） |
+
+**安装指令：**
+
+```
+安装 video-code-studio（GPT-code-video-skills）。
+来源：https://github.com/zhenbai123/GPT-code-video-skills（⭐ 443）
+安装方式（任选，按平台挑一行）：
+- Claude：git clone https://github.com/zhenbai123/GPT-code-video-skills.git ~/.claude/skills/video-code-studio
+- Codex：git clone https://github.com/zhenbai123/GPT-code-video-skills.git ~/.codex/skills/video-code-studio
+- 通用 .agents（Gemini / Antigravity / Muse）：git clone https://github.com/zhenbai123/GPT-code-video-skills.git ~/.agents/skills/video-code-studio
+- 豆包 / 千问 / MiniMax：直接导入仓库里的 SKILL.md + references/
+
+安装后，Agent 提供三种模式（渐进式加载，不会一次塞满上下文）：
+- 模式 A 选型：从 662 个开源 AI 视频技能里按分类（框架/promo/科普/剪辑/短视频/数字人/故事/动效/剧本/MV）、
+  星数、技术栈与 SAFE/CAUTION 安全评级检索对比（scripts/query_skills.py，仅需 python3）
+- 模式 B 反推：喂一条参考视频，scripts/reverse_video_probe.py 自动切镜、抽首中尾三联关键帧、
+  出故事板与 VIDEO.md 骨架，再反推文生图 Image Prompt、图生视频 Video Prompt 与纯代码动效规格
+- 模式 C 出片：纯代码直出（Canvas / Remotion / HyperFrames / Manim / Three.js），
+  六步 SOP 到 ffmpeg 封装 + ffprobe 终验，附 16 项端到端实测基准
+脚本零 pip 依赖，需要系统 python3 + ffmpeg/ffprobe。
+```
+
+---
+
+### 249 — filming-software（软件产品影片）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | ibelick（⭐ 3.2k） |
+| **分类** | 视频制作 |
+| **一句话** | 把网站/App 拍成产品影片：真实屏幕、真实镜头语言、硬切分镜，逐帧渲染成 MP4（发布片/功能预告/首屏循环） |
+| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
+
+**安装指令：**
+
+```
+安装 filming-software Skill。
+来源：https://github.com/ibelick/skills/tree/main/skills/filming-software（⭐ 3.2k）
+安装方式：npx skills add ibelick/skills（交互里勾选 filming-software；或只复制 skills/filming-software 目录）
+在线说明：https://www.ui-skills.com/skills/ibelick/filming-software
+
+安装后，Agent 产出「像用摄影机拍的、而不是录屏或动画」的产品短片：
+- 真实页面 + 操作员式运镜（推近、滑动、摇焦、多页巡览）
+- 镜头之间用硬切衔接，节奏快、不装饰
+- 每一帧都按摄影标准合成（配合 photographing-software 的成像管线、device-frames 的设备几何）
+- 逐帧渲染出 MP4，适合发布片、功能预告、Hero loop、社媒短片
+```
+
+---
+
+### 250 — photographing-software（软件产品摄影）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | ibelick（⭐ 3.2k） |
+| **分类** | 视频制作 |
+| **一句话** | 把网页/App 拍成照片级产品图：真实设备屏 + 3D 房间光 + 景深虚化 + 胶片质感，而不是贴图 mockup |
+| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
+
+**安装指令：**
+
+```
+安装 photographing-software Skill。
+来源：https://github.com/ibelick/skills/tree/main/skills/photographing-software（⭐ 3.2k）
+安装方式：npx skills add ibelick/skills（交互里勾选 photographing-software；或只复制该目录）
+在线说明：https://www.ui-skills.com/skills/ibelick/photographing-software
+
+安装后，Agent 按「抓页面 → 当屏幕材质 → 3D 渲染设备与房间 → 按深度虚化 → 成片调色」管线出图：
+- 产品图、发布视觉、Hero 图、社媒配图
+- 支持 UI 文字特写、桌面三分之四视角、整机全身照
+- 典型路线：无头浏览器抓页面 + WebGL（如 three.js）渲设备与房间，先检查环境再决定是否加依赖
+- 配合 device-frames（设备外框）与 filming-software（产品影片）使用
+```
+
+---
+
+### 251 — session-reels（编码会话回放短片）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | ibelick（⭐ 3.2k） |
+| **分类** | 视频制作 |
+| **一句话** | 把过往编码 Agent 会话变成可滑动的短视频信息流（一条会话 = 一条 reel），可回放并导出 MP4 |
+| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
+
+**安装指令：**
+
+```
+安装 session-reels Skill。
+来源：https://github.com/ibelick/skills/tree/main/skills/session-reels（⭐ 3.2k）
+安装方式：npx skills add ibelick/skills（交互里勾选 session-reels；或只复制该目录）
+在线说明：https://www.ui-skills.com/skills/ibelick/session-reels
+
+安装后，Agent 打开一个本地页面，逐条浏览你做过的工作：
+- 从历史会话里抽取构建过程，一条会话渲染成一条竖屏 reel，可左右滑动、重播
+- 适合「我这周做了什么」「把建好的东西秀出来」、周报炫技或社媒切片
+- 任意一条可导出 MP4（需要 Chrome + ffmpeg；Node 22.18+ / 23.6+，macOS 或 Linux）
 ```
 
 ---
@@ -4320,7 +4729,7 @@ MIT 开源、本地运行、2700+ 测试。
 | **来源** | D4Vinci |
 | **分类** | 数据采集与爬虫 |
 | **一句话** | 网站改版它自己适应，持续躲封禁，免费版能打付费的 |
-| **最新版本** | `v0.5.3`（2026-12-06） |
+| **最新版本** | `v0.5.4`（2026-12-13） |
 
 **安装指令：**
 
@@ -5039,7 +5448,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | bowenliang123（⭐ 1.3k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 上下文可视化与管理：组成、统计、演进、压缩、剪枝一目了然 |
-| **最新版本** | `v0.94.1`（2026-12-12） |
+| **最新版本** | `v0.95.0`（2026-12-13） |
 
 **安装指令：**
 
@@ -5157,7 +5566,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | NanmiCoder（⭐ 1.5k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 给 DSH 加 Agent 团队：多角色并行协作、任务分派与结果汇总 |
-| **最新版本** | `v0.1.33`（2026-12-09） |
+| **最新版本** | `v0.1.34`（2026-12-13） |
 
 **安装指令：**
 
@@ -5685,7 +6094,7 @@ Apache-2.0；社区维护，非 DeepSeek 官方产品。
 | **来源** | ccch1mneyyy（⭐ 8.4k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | DeepSeek Harness 的 Android 客户端：手机本机装 Linux 环境直接跑 DSH，也能远程遥控电脑/服务器上的 DSH |
-| **最新版本** | `v1.8.2`（2026-12-10） |
+| **最新版本** | `v1.9.2`（2026-12-13） |
 
 **安装指令：**
 
@@ -5962,7 +6371,7 @@ Web 端：dsh plugin --profile web add dsh-computer-use-win，然后重启 dsh w
 5. Frontend Design — Anthropic 官方，去 AI 感设计
 6. ui-ux-pro-max — ⭐ 124k，50 种设计风格 + 97 种配色方案
 22. frontend-polish — 优化界面细节和视觉一致性
-84. taste-skill — Leonxlnx（⭐ 84k），反模板化前端设计框架
+84. taste-skill — Leonxlnx（⭐ 129k），反模板化前端设计框架（艺术指导 + 参考图 + 浏览器自检）
 85. gsap-skills — greensock（⭐ 14.8k），GSAP 动画官方 AI Skill
 112. architecture-diagram — Hermes Agent 官方内置，暗色 SVG 架构图
 113. excalidraw — Hermes Agent 官方可选，手绘风 Excalidraw 图表
@@ -5987,6 +6396,18 @@ Web 端：dsh plugin --profile web add dsh-computer-use-win，然后重启 dsh w
 236. brand-guidelines — Anthropic 官方（⭐ 207.6k），Anthropic 品牌视觉规范
 237. theme-factory — Anthropic 官方（⭐ 207.6k），产物主题工厂（10 套预设）
 238. web-artifacts-builder — Anthropic 官方（⭐ 207.6k），复杂 HTML artifact 构建
+252. ui-skills-root — ibelick（⭐ 3.2k），UI 技能路由层（按任务只加载最小够用技能）
+253. baseline-ui — ibelick（⭐ 3.2k），一次快速清理 AI 味 UI（间距/层级/排版）
+254. improve-ui — ibelick（⭐ 3.2k），只读审计 UI 问题并写实施计划
+255. create-design-md — ibelick（⭐ 3.2k），从仓库/网站提炼 DESIGN.md 设计规范
+256. component-canvas — ibelick（⭐ 3.2k），可缩放画布展示真实组件与变体
+257. create-canvas — ibelick（⭐ 3.2k），对话搭自由画布做探索对比
+258. extract-taste — ibelick（⭐ 3.2k），任意视觉参考拆成真实代码「品味画布」
+259. refine-taste — ibelick（⭐ 3.2k），逐版把品味画布推近原图（v2/v3…）
+260. fixing-accessibility — ibelick（⭐ 3.2k），审计修复无障碍（ARIA/键盘/焦点/对比度）
+261. fixing-metadata — ibelick（⭐ 3.2k），审计修复 SEO 与分享元数据
+262. fixing-motion-performance — ibelick（⭐ 3.2k），修复动画掉帧与布局抖动
+263. device-frames — ibelick（⭐ 3.2k），截图/视频/活组件套手机笔电等设备外框
 
 【内容创作】
 7. baoyu-skills — JimLiu（⭐ 25.6k），20 个视觉设计 Skill
@@ -6043,6 +6464,10 @@ Web 端：dsh plugin --profile web add dsh-computer-use-win，然后重启 dsh w
 130. seedance-2-5-video-director — liyue-aigc（★ 566），Seedance 2.5 视频导演（脚本/诊断/人物锁定）
 171. digital-human-koubo — andyhuo520（⭐ 1.3k），一张照片 + 一句话出数字人口播成片
 186. ffmpeg-skill — kajisho5（⭐ 6.9k），42 个 FFmpeg 工具 + MCP 的本地视频剪辑
+248. video-code-studio — zhenbai123（⭐ 443），662 个开源视频技能路由 + 视频逆向反推提示词
+249. filming-software — ibelick（⭐ 3.2k），把网站/App 拍成产品影片（运镜 + 硬切，逐帧渲 MP4）
+250. photographing-software — ibelick（⭐ 3.2k），照片级软件产品图（3D 设备 + 景深 + 房间光）
+251. session-reels — ibelick（⭐ 3.2k），历史编码会话变可滑动短 reel，可导出 MP4
 
 【商业与金融】
 10. Business Data Analyst — 商业分析与指标拆解
