@@ -975,7 +975,7 @@ CLI 命令为 graphify，PyPI 包名为 graphifyy（双 y）。
 | **来源** | backnotprop（⭐ 6.4k） |
 | **分类** | 开发与编码 |
 | **一句话** | Poteto（Cursor / React 核心团队）的严谨工程技能集：40+ Skills + 24 条原则 + poteto-mode 22 个 playbook，让 Agent 写得更少但更可靠 |
-| **最新版本** | 默认分支（最新提交 2026-12-13，无 tag） |
+| **最新版本** | 默认分支（最新提交 2026-12-14，无 tag） |
 
 **安装指令：**
 
@@ -1718,7 +1718,7 @@ HTML/CSS 设计系统，做出高质感前端。
 | **来源** | pbakaus / Paul Bakaus（⭐ 78.9k） |
 | **分类** | 前端与设计 |
 | **一句话** | 让 AI 编码 Agent 更懂设计的技能：1 个 skill + 24 个命令 + 实时浏览器迭代 + 59 条确定性检测规则 |
-| **最新版本** | `engine-v0.1.49`（2026-12-13） |
+| **最新版本** | `engine-v0.1.50`（2026-12-14） |
 
 **安装指令：**
 
@@ -1801,7 +1801,7 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 | **来源** | cathrynlavery（⭐ 62.1k） |
 | **分类** | 前端与设计 |
 | **一句话** | 45 种编辑级图表：一句话让 Agent 产出单文件 HTML + SVG（架构/时序/ER/象限/桑基/甘特等），可拉取网站配色字体做品牌化 |
-| **最新版本** | 默认分支（最新提交 2026-12-13，无 tag） |
+| **最新版本** | 默认分支（最新提交 2026-12-14，无 tag） |
 
 **安装指令：**
 
@@ -2188,7 +2188,10 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 ```
 安装 ui-skills-root Skill。
 来源：https://github.com/ibelick/skills/tree/main/skills/ui-skills-root（⭐ 3.2k）
-安装方式：npx skills add ibelick/skills（交互里勾选 ui-skills-root；或只复制该目录）
+安装方式（任选）：
+- npx skills add ibelick/skills（交互里勾选 ui-skills-root）
+- 直接复制：把 skills/ui-skills-root 整个目录放进你的 skills 目录
+- Claude Code：/plugin marketplace add ibelick/skills，再 /plugin install skills@ibelick
 在线说明：https://www.ui-skills.com/skills/ibelick/ui-skills-root
 
 安装后，做任何 UI 相关任务前先走这一层：npx ui-skills start 会展示路由技能，
@@ -2212,7 +2215,10 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 ```
 安装 baseline-ui Skill。
 来源：https://github.com/ibelick/skills/tree/main/skills/baseline-ui（⭐ 3.2k）
-安装方式：npx skills add ibelick/skills（交互里勾选 baseline-ui；或只复制该目录）
+安装方式（任选）：
+- npx skills add ibelick/skills（交互里勾选 baseline-ui）
+- 直接复制：把 skills/baseline-ui 整个目录放进你的 skills 目录
+- Claude Code：/plugin marketplace add ibelick/skills，再 /plugin install skills@ibelick
 在线说明：https://www.ui-skills.com/skills/ibelick/baseline-ui
 
 安装后，输入 /baseline-ui 即对当前对话里的 UI 工作套用一套硬性基线约束：
@@ -2235,7 +2241,10 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 ```
 安装 improve-ui Skill。
 来源：https://github.com/ibelick/skills/tree/main/skills/improve-ui（⭐ 3.2k）
-安装方式：npx skills add ibelick/skills（交互里勾选 improve-ui；或只复制该目录）
+安装方式（任选）：
+- npx skills add ibelick/skills（交互里勾选 improve-ui）
+- 直接复制：把 skills/improve-ui 整个目录放进你的 skills 目录
+- Claude Code：/plugin marketplace add ibelick/skills，再 /plugin install skills@ibelick
 在线说明：https://www.ui-skills.com/skills/ibelick/improve-ui
 
 安装后，Agent 用产品自身的设计证据（token/组件/规则）当基准做体检：
@@ -2261,7 +2270,10 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 ```
 安装 create-design-md Skill。
 来源：https://github.com/ibelick/skills/tree/main/skills/create-design-md（⭐ 3.2k）
-安装方式：npx skills add ibelick/skills（交互里勾选 create-design-md；或只复制该目录）
+安装方式（任选）：
+- npx skills add ibelick/skills（交互里勾选 create-design-md）
+- 直接复制：把 skills/create-design-md 整个目录放进你的 skills 目录
+- Claude Code：/plugin marketplace add ibelick/skills，再 /plugin install skills@ibelick
 在线说明：https://www.ui-skills.com/skills/ibelick/create-design-md
 
 安装后，Agent 只写 DESIGN.md 一个文件（不动产品源码/依赖/配置）：
@@ -2287,7 +2299,10 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 ```
 安装 component-canvas Skill。
 来源：https://github.com/ibelick/skills/tree/main/skills/component-canvas（⭐ 3.2k）
-安装方式：npx skills add ibelick/skills（交互里勾选 component-canvas；或只复制该目录）
+安装方式（任选）：
+- npx skills add ibelick/skills（交互里勾选 component-canvas）
+- 直接复制：把 skills/component-canvas 整个目录放进你的 skills 目录
+- Claude Code：/plugin marketplace add ibelick/skills，再 /plugin install skills@ibelick
 在线说明：https://www.ui-skills.com/skills/ibelick/component-canvas
 
 安装后，Agent 搭一块可平移缩放的全屏画布，把项目里真实组件摆上去对比：
@@ -2312,7 +2327,10 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 ```
 安装 create-canvas Skill。
 来源：https://github.com/ibelick/skills/tree/main/skills/create-canvas（⭐ 3.2k）
-安装方式：npx skills add ibelick/skills（交互里勾选 create-canvas；或只复制该目录）
+安装方式（任选）：
+- npx skills add ibelick/skills（交互里勾选 create-canvas）
+- 直接复制：把 skills/create-canvas 整个目录放进你的 skills 目录
+- Claude Code：/plugin marketplace add ibelick/skills，再 /plugin install skills@ibelick
 在线说明：https://www.ui-skills.com/skills/ibelick/create-canvas
 
 安装后，Agent 按项目既有框架、组件、字体、设计 token、主题与权限建画布：
@@ -2338,7 +2356,10 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 ```
 安装 extract-taste Skill。
 来源：https://github.com/ibelick/skills/tree/main/skills/extract-taste（⭐ 3.2k）
-安装方式：npx skills add ibelick/skills（交互里勾选 extract-taste；或只复制该目录）
+安装方式（任选）：
+- npx skills add ibelick/skills（交互里勾选 extract-taste）
+- 直接复制：把 skills/extract-taste 整个目录放进你的 skills 目录
+- Claude Code：/plugin marketplace add ibelick/skills，再 /plugin install skills@ibelick
 在线说明：https://www.ui-skills.com/skills/ibelick/extract-taste
 
 安装后，Agent 一源一画布（taste/<source-slug>/index.html）：
@@ -2363,7 +2384,10 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 ```
 安装 refine-taste Skill。
 来源：https://github.com/ibelick/skills/tree/main/skills/refine-taste（⭐ 3.2k）
-安装方式：npx skills add ibelick/skills（交互里勾选 refine-taste；或只复制该目录）
+安装方式（任选）：
+- npx skills add ibelick/skills（交互里勾选 refine-taste）
+- 直接复制：把 skills/refine-taste 整个目录放进你的 skills 目录
+- Claude Code：/plugin marketplace add ibelick/skills，再 /plugin install skills@ibelick
 在线说明：https://www.ui-skills.com/skills/ibelick/refine-taste
 
 安装后（前置依赖：extract-taste）：
@@ -2388,7 +2412,10 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 ```
 安装 fixing-accessibility Skill。
 来源：https://github.com/ibelick/skills/tree/main/skills/fixing-accessibility（⭐ 3.2k）
-安装方式：npx skills add ibelick/skills（交互里勾选 fixing-accessibility；或只复制该目录）
+安装方式（任选）：
+- npx skills add ibelick/skills（交互里勾选 fixing-accessibility）
+- 直接复制：把 skills/fixing-accessibility 整个目录放进你的 skills 目录
+- Claude Code：/plugin marketplace add ibelick/skills，再 /plugin install skills@ibelick
 在线说明：https://www.ui-skills.com/skills/ibelick/fixing-accessibility
 
 安装后，输入 /fixing-accessibility 即对当前对话里的 UI 套用无障碍约束：
@@ -2411,7 +2438,10 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 ```
 安装 fixing-metadata Skill。
 来源：https://github.com/ibelick/skills/tree/main/skills/fixing-metadata（⭐ 3.2k）
-安装方式：npx skills add ibelick/skills（交互里勾选 fixing-metadata；或只复制该目录）
+安装方式（任选）：
+- npx skills add ibelick/skills（交互里勾选 fixing-metadata）
+- 直接复制：把 skills/fixing-metadata 整个目录放进你的 skills 目录
+- Claude Code：/plugin marketplace add ibelick/skills，再 /plugin install skills@ibelick
 在线说明：https://www.ui-skills.com/skills/ibelick/fixing-metadata
 
 安装后，Agent 按工作流逐页体检：找出缺失/错误的 title、description、canonical、OG 标签，
@@ -2434,7 +2464,10 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 ```
 安装 fixing-motion-performance Skill。
 来源：https://github.com/ibelick/skills/tree/main/skills/fixing-motion-performance（⭐ 3.2k）
-安装方式：npx skills add ibelick/skills（交互里勾选 fixing-motion-performance；或只复制该目录）
+安装方式（任选）：
+- npx skills add ibelick/skills（交互里勾选 fixing-motion-performance）
+- 直接复制：把 skills/fixing-motion-performance 整个目录放进你的 skills 目录
+- Claude Code：/plugin marketplace add ibelick/skills，再 /plugin install skills@ibelick
 在线说明：https://www.ui-skills.com/skills/ibelick/fixing-motion-performance
 
 安装后，输入 /fixing-motion-performance 即对当前对话的动画工作套用性能约束：
@@ -2457,7 +2490,10 @@ CLI：npx impeccable detect <目录|文件|URL>，可接 CI（--json）。Apache
 ```
 安装 device-frames Skill。
 来源：https://github.com/ibelick/skills/tree/main/skills/device-frames（⭐ 3.2k）
-安装方式：npx skills add ibelick/skills（交互里勾选 device-frames；或只复制该目录）
+安装方式（任选）：
+- npx skills add ibelick/skills（交互里勾选 device-frames）
+- 直接复制：把 skills/device-frames 整个目录放进你的 skills 目录
+- Claude Code：/plugin marketplace add ibelick/skills，再 /plugin install skills@ibelick
 在线说明：https://www.ui-skills.com/skills/ibelick/device-frames
 
 安装后，Agent 按项目工具链产出带设备外框的视觉物料：
@@ -3315,7 +3351,7 @@ OCR 提取能力已并入内置 pdf Skill（skills/productivity/pdf，含 pymupd
 | **来源** | heygen-com |
 | **分类** | 视频制作 |
 | **一句话** | 一句话生成动效视频：HTML/CSS/动画制作产品介绍/动态海报/知识视频，输出 MP4 |
-| **最新版本** | `v0.10.42`（2026-12-13） |
+| **最新版本** | `v0.10.43`（2026-12-14） |
 
 **安装指令：**
 
@@ -3718,7 +3754,10 @@ MCP：通过 mcp/server.py 以 stdio 提供；默认 tools/list 只暴露核心 
 ```
 安装 filming-software Skill。
 来源：https://github.com/ibelick/skills/tree/main/skills/filming-software（⭐ 3.2k）
-安装方式：npx skills add ibelick/skills（交互里勾选 filming-software；或只复制 skills/filming-software 目录）
+安装方式（任选）：
+- npx skills add ibelick/skills（交互里勾选 filming-software）
+- 直接复制：把 skills/filming-software 整个目录放进你的 skills 目录
+- Claude Code：/plugin marketplace add ibelick/skills，再 /plugin install skills@ibelick
 在线说明：https://www.ui-skills.com/skills/ibelick/filming-software
 
 安装后，Agent 产出「像用摄影机拍的、而不是录屏或动画」的产品短片：
@@ -3744,7 +3783,10 @@ MCP：通过 mcp/server.py 以 stdio 提供；默认 tools/list 只暴露核心 
 ```
 安装 photographing-software Skill。
 来源：https://github.com/ibelick/skills/tree/main/skills/photographing-software（⭐ 3.2k）
-安装方式：npx skills add ibelick/skills（交互里勾选 photographing-software；或只复制该目录）
+安装方式（任选）：
+- npx skills add ibelick/skills（交互里勾选 photographing-software）
+- 直接复制：把 skills/photographing-software 整个目录放进你的 skills 目录
+- Claude Code：/plugin marketplace add ibelick/skills，再 /plugin install skills@ibelick
 在线说明：https://www.ui-skills.com/skills/ibelick/photographing-software
 
 安装后，Agent 按「抓页面 → 当屏幕材质 → 3D 渲染设备与房间 → 按深度虚化 → 成片调色」管线出图：
@@ -3770,7 +3812,10 @@ MCP：通过 mcp/server.py 以 stdio 提供；默认 tools/list 只暴露核心 
 ```
 安装 session-reels Skill。
 来源：https://github.com/ibelick/skills/tree/main/skills/session-reels（⭐ 3.2k）
-安装方式：npx skills add ibelick/skills（交互里勾选 session-reels；或只复制该目录）
+安装方式（任选）：
+- npx skills add ibelick/skills（交互里勾选 session-reels）
+- 直接复制：把 skills/session-reels 整个目录放进你的 skills 目录
+- Claude Code：/plugin marketplace add ibelick/skills，再 /plugin install skills@ibelick
 在线说明：https://www.ui-skills.com/skills/ibelick/session-reels
 
 安装后，Agent 打开一个本地页面，逐条浏览你做过的工作：
@@ -5374,7 +5419,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | deepseek-ai（⭐ 264k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 万物皆插件的开源 Agent Harness，Web UI / 桌面端 / CLI 三种形态，插件生态的底座 |
-| **最新版本** | `dsh-v0.3.0-rc.1`（tag，最新提交 2026-12-12） |
+| **最新版本** | `dsh-v0.3.0-rc.2`（tag，最新提交 2026-12-14） |
 
 **安装指令：**
 
@@ -5400,7 +5445,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | dsh-market（⭐ 9.3k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | DSH 内置可视化插件市场：搜索、分类、一键安装升级，附带主题切换 |
-| **最新版本** | `v1.88.1`（2026-12-12） |
+| **最新版本** | `v1.88.2`（2026-12-14） |
 
 **安装指令：**
 
@@ -5638,7 +5683,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | dream-num（⭐ 303） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 把表格/文档/幻灯片/多维表搬进 DSH，产出 xlsx/docx/pptx 并支持多 Agent 协作 |
-| **最新版本** | `v0.7.0`（2026-12-11） |
+| **最新版本** | `v0.7.1`（2026-12-14） |
 
 **安装指令：**
 
@@ -5662,7 +5707,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | volcengine（⭐ 41k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 火山引擎自进化上下文数据库，为 DSH 提供跨会话记忆、知识 RAG 与自动召回 |
-| **最新版本** | `v0.5.8`（2026-12-07） |
+| **最新版本** | `v0.5.9`（2026-12-14） |
 
 **安装指令：**
 
