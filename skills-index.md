@@ -1,8 +1,8 @@
 ---
 title:   "The AI King — AI 一键安装索引"
 version: "2.0"
-updated: "2026-12-14"
-total:   261
+updated: "2026-12-15"
+total:   262
 ---
 
 # 🎯 The AI King — AI 一键安装索引
@@ -913,7 +913,7 @@ CLI 命令为 graphify，PyPI 包名为 graphifyy（双 y）。
 | **来源** | GoogleChrome（⭐ 7.6k） |
 | **分类** | 开发与编码 |
 | **一句话** | Chrome/Edge/Firefox/MDN 共同维护的 Web 平台技能：250 个现代特性 + 203 个真实用例，引导 Agent 用原生 API 替代过时写法 |
-| **最新版本** | `v1.0.4`（2026-12-07） |
+| **最新版本** | `v1.0.5`（2026-12-14） |
 
 **安装指令：**
 
@@ -949,7 +949,7 @@ CLI 命令为 graphify，PyPI 包名为 graphifyy（双 y）。
 | **来源** | GoogleChrome（⭐ 7.6k） |
 | **分类** | 开发与编码 |
 | **一句话** | 同仓库的 Chrome 扩展技能包：Manifest V3、Service Worker、扩展 API 与 Chrome Web Store 发布规范 |
-| **最新版本** | `v1.0.4`（2026-12-07） |
+| **最新版本** | `v1.0.5`（2026-12-14） |
 
 **安装指令：**
 
@@ -1666,7 +1666,7 @@ HTML/CSS 设计系统，做出高质感前端。
 | **来源** | shader-effects-inc（⭐ 3.6k） |
 | **分类** | 前端与设计 |
 | **一句话** | 200+ WebGPU 特效组件：渐变/噪点/玻璃/金属/光效/畸变/转场/模糊/光标特效，支持 React/Vue/Svelte/Solid/JS/Framer |
-| **最新版本** | `v5.0.1`（2026-12-04） |
+| **最新版本** | `v5.0.2`（2026-12-14） |
 
 **安装指令：**
 
@@ -1718,7 +1718,7 @@ HTML/CSS 设计系统，做出高质感前端。
 | **来源** | pbakaus / Paul Bakaus（⭐ 78.9k） |
 | **分类** | 前端与设计 |
 | **一句话** | 让 AI 编码 Agent 更懂设计的技能：1 个 skill + 24 个命令 + 实时浏览器迭代 + 59 条确定性检测规则 |
-| **最新版本** | `engine-v0.1.50`（2026-12-14） |
+| **最新版本** | `skill-v4.13.16`（2026-12-14） |
 
 **安装指令：**
 
@@ -2914,7 +2914,7 @@ Office/PDF 文档创建、编辑与格式转换。
 | **来源** | iOfficeAI（⭐ 29.8k） |
 | **分类** | 文档处理 |
 | **一句话** | AI Agent 专用 Office 文档工具：创建、编辑和自动化 Word/Excel/PPT，单二进制免装 Office |
-| **最新版本** | `v1.0.164`（2026-12-07） |
+| **最新版本** | `v1.0.165`（2026-12-14） |
 
 **安装指令：**
 
@@ -3351,7 +3351,7 @@ OCR 提取能力已并入内置 pdf Skill（skills/productivity/pdf，含 pymupd
 | **来源** | heygen-com |
 | **分类** | 视频制作 |
 | **一句话** | 一句话生成动效视频：HTML/CSS/动画制作产品介绍/动态海报/知识视频，输出 MP4 |
-| **最新版本** | `v0.10.43`（2026-12-14） |
+| **最新版本** | `v0.10.45`（2026-12-15） |
 
 **安装指令：**
 
@@ -3389,7 +3389,7 @@ OCR 提取能力已并入内置 pdf Skill（skills/productivity/pdf，含 pymupd
 | **来源** | Remotion 官方 |
 | **分类** | 视频制作 |
 | **一句话** | 用 React 代码批量制作视频：排行榜/数据周报/产品更新/固定栏目视频 |
-| **最新版本** | 默认分支（最新提交 2026-12-07，无 tag） |
+| **最新版本** | 默认分支（最新提交 2026-12-14，无 tag） |
 
 **安装指令：**
 
@@ -3512,7 +3512,7 @@ OCR 提取能力已并入内置 pdf Skill（skills/productivity/pdf，含 pymupd
 | **来源** | calesthio |
 | **分类** | 视频制作 |
 | **一句话** | 世界首个开源 agentic 视频生产系统：12 条 pipeline、100+ 工具、700+ agent skills |
-| **最新版本** | 默认分支（最新提交 2026-12-11，无 tag） |
+| **最新版本** | 默认分支（最新提交 2026-12-14，无 tag） |
 
 **安装指令：**
 
@@ -4085,7 +4085,7 @@ MCP：通过 mcp/server.py 以 stdio 提供；默认 tools/list 只暴露核心 
 | **来源** | coreyhaines31 / Corey Haines（⭐ 32.8k） |
 | **分类** | 商业与金融 |
 | **一句话** | 面向营销的 AI Agent 技能合集：CRO、文案、SEO、分析、增长工程，40+ 个可复用营销技能 |
-| **最新版本** | `v2.14.59`（2026-12-11） |
+| **最新版本** | `v2.14.63`（2026-12-14） |
 
 **安装指令：**
 
@@ -4734,7 +4734,7 @@ MIT 开源、本地运行、2700+ 测试。
 | **来源** | apify |
 | **分类** | 数据采集与爬虫 |
 | **一句话** | 自动换代理/重试/伪装指纹/管队列，整套躲限制的爬虫框架 |
-| **最新版本** | `v4.0.0`（2026-12-03） |
+| **最新版本** | `v4.0.1`（2026-12-14） |
 
 **安装指令：**
 
@@ -5469,7 +5469,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | awesome-dsh-plugin（⭐ 21.1k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 社区维护的 DSH 插件精选清单，按 AGI/UI/记忆/工具/通知等 24 类整理 |
-| **最新版本** | 默认分支（最新提交 2026-12-13，无 tag） |
+| **最新版本** | 默认分支（最新提交 2026-12-14，无 tag） |
 
 **安装指令：**
 
@@ -5493,7 +5493,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | bowenliang123（⭐ 1.3k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 上下文可视化与管理：组成、统计、演进、压缩、剪枝一目了然 |
-| **最新版本** | `v0.95.0`（2026-12-13） |
+| **最新版本** | `v0.95.3`（2026-12-14） |
 
 **安装指令：**
 
@@ -5564,7 +5564,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | ysr666（⭐ 1.1k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 文本模型的「眼睛」：免费视觉链 + 像素级工具（问答/定位/裁剪/OCR/抠图） |
-| **最新版本** | `v3.6.1`（2026-12-11） |
+| **最新版本** | `v3.6.2`（2026-12-14） |
 
 **安装指令：**
 
@@ -5636,7 +5636,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | xmanrui（⭐ 1.2k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 扫码/凭据把飞书、微信、钉钉、QQ、Slack、Telegram 等 9 个 IM 接进 DSH |
-| **最新版本** | `v5.14.0`（2026-12-13） |
+| **最新版本** | `v5.14.1`（2026-12-14） |
 
 **安装指令：**
 
@@ -5683,7 +5683,7 @@ DeepSeek Harness（`dsh`）是 DeepSeek 开源、以「万物皆插件」为架�
 | **来源** | dream-num（⭐ 303） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 把表格/文档/幻灯片/多维表搬进 DSH，产出 xlsx/docx/pptx 并支持多 Agent 协作 |
-| **最新版本** | `v0.7.1`（2026-12-14） |
+| **最新版本** | `v0.8.0`（2026-12-14） |
 
 **安装指令：**
 
@@ -5781,7 +5781,7 @@ npm 名与 github: 源二选一，不要混装；桌面端使用 desktop profile
 | **来源** | anywhere-labs（⭐ 33.6k） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | 为 DSH 插件生态打造的桌面端，桌面本身也是插件，内置插件市场 |
-| **最新版本** | `v2.0.27-next`（2026-12-12） |
+| **最新版本** | `v2.0.28-next`（2026-12-14） |
 
 **安装指令：**
 
@@ -6105,7 +6105,7 @@ npm：https://www.npmjs.com/package/@tinyforge/dsh-plugin-manager-wj
 | **来源** | MichengAI（⭐ 283） |
 | **分类** | DeepSeek Harness 插件 |
 | **一句话** | DSH 归档会话管理器：960px 居中面板统一搜索/收藏/预览/恢复/清理已归档与未归档会话，含空闲清理与孤儿子代理回收 |
-| **最新版本** | `v1.8.2`（2026-12-13） |
+| **最新版本** | `v1.8.3`（2026-12-15） |
 
 **安装指令：**
 
@@ -6334,6 +6334,49 @@ Web 端：dsh plugin --profile web add dsh-computer-use-win，然后重启 dsh w
 - 屏幕边缘/指针提示、对话内步骤记录、推理进度浮层；Esc（或自定义快捷键）随时停止
 设置：Settings → Computer Use（电脑操控）；工具加载可选 All(26) / Lite(12) / Lazy(1) / Custom。
 要求：Windows + PowerShell 5.1（7 仅部分能力验证）；独立 MCP 或 DSH Web 需 Node ≥ 22。MIT。
+```
+
+---
+
+### 264 — dsh-skills-wj（WJ 武库 · 21 个版本化 DSH Skill）
+
+| 字段 | 值 |
+|------|-----|
+| **来源** | phoenixlucky |
+| **分类** | DeepSeek Harness 插件 |
+| **一句话** | 版本化的 DSH skill 源目录：official 14 个 + skills 7 个共 21 个 skill，整仓即一个 DSH bundle，可 npm 安装 |
+| **最新版本** | `v1.2.11`（2026-12-15） |
+
+**安装指令：**
+
+```
+安装 dsh-skills-wj（WJ 武库 · DSH bundle 插件）。
+来源：https://github.com/phoenixlucky/dsh-skills-wj
+npm：https://www.npmjs.com/package/@tinyforge/dsh-skills-wj
+安装方式（任选）：
+- npm（不落源码树，只带 skills/）：
+  dsh plugin --profile desktop add @tinyforge/dsh-skills-wj
+  （Web 端把 --profile desktop 换成 --profile web）
+- git（能拿到 official/ 与 scripts/）：
+  git clone https://github.com/phoenixlucky/dsh-skills-wj.git
+  dsh plugin --profile desktop add file:<克隆目录>
+- 只在 profile 里挂目录：cordis.patch.yml 加 host 级 skill-filesystem
+  （bundledSkillDir: '<检出路径>/skills'）与 tool-skill 两项
+
+安装后，插件列表显示「WJ 武库」（英文回落 Skill arsenal），共 21 个版本化 skill：
+- skills/（7，随 npm 包分发）：zuowang-skill、chrome-extensions、modern-web-guidance、
+  mcp-builder、webapp-testing、frontend-design、pdf
+- official/（14，官方目录，需 git 克隆得到）：figma-design-skill、superpowers、ponytail、
+  ui-ux-pro-max、officecli、weiliaozi-skill、vision-liao-memory、taste-skill、zerotoken-skill、
+  moon-lovers、bug-hunt、code-review、release-notes、github
+- 14 个是上游全文（含 figma-design-skill 2.16.0、superpowers v7.1.0、ponytail v5.4.0、
+  modern-web-guidance v1.0.5、ui-ux-pro-max、anthropics 的 mcp-builder/webapp-testing/frontend-design/pdf 等）；
+  7 个仍是摘要条（taste-skill 体积大、zerotoken-skill GPL-3.0、moon-lovers 无 LICENSE、
+  bug-hunt/code-review/release-notes 上游无源、github 非仓库），原因记在各目录的 source-note
+- 优先级：bundled 根 rank 600，~/.dsh/skills 为 400（同名 skill 会被用户目录覆盖）
+更新：克隆目录 git pull 后新会话即读到新内容；改了 frontmatter 名称时重启 DSH 最稳妥。
+校验：npm run check:skills（缺文件 / 缺 frontmatter / name 与目录不符 / 重名）。
+许可：自有内容 MIT（第三方部分见 README「第三方内容与许可」）。
 ```
 
 ---
@@ -6634,6 +6677,7 @@ Web 端：dsh plugin --profile web add dsh-computer-use-win，然后重启 dsh w
 180. dsh-opencode-patch — npm（viztor），OpenCode Zen/Go 接入 DSH（会话亲和/协议路由/额度计量）
 181. DSH-to-Figma — Duoasa（⭐ 56），Figma 原生画布接入 DSH（读写设计/组件/变量/导出）
 184. dsh-computer-use-win — Yu-tao-Li，Windows 电脑操控（UIA / OCR / 后台键鼠 / CDP 浏览器）
+264. dsh-skills-wj — phoenixlucky（npm @tinyforge/dsh-skills-wj），WJ 武库：21 个版本化 DSH skill（official 14 + skills 7），整仓一个 DSH bundle
 
 请根据上面每个 Skill 的「安装指令」完成安装，如果存在，则覆盖安装。
 ```
