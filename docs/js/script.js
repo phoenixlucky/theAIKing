@@ -3,9 +3,6 @@
 (function () {
   'use strict';
 
-  // 当前 Reasonix 编译器已安装的 Skill（对应 skills.json 的 id）
-  const REASONIX_INSTALLED_IDS = new Set([5, 9, 11, 20, 21, 22, 23, 24, 36, 84, 100]);
-  const INSTALLED_CAT = 'installed';
   const SKILLS_CAT = 'skills';   // 纯技能（不含插件）
   const PLUGINS_CAT = 'plugins'; // 插件（当前即 DeepSeek Harness 插件）
   const DSH_CAT = 'dsh';         // 插件对应的数据分类 id
@@ -44,7 +41,6 @@
       filterAria: '技能分类筛选',
       skillsOnly: '技能',
       pluginsOnly: '插件',
-      reasonix: 'Reasonix 推荐',
       lspFilter: '语言服务器 LSP',
       selectedLabel: '已选',
       itemUnit: '项',
@@ -89,7 +85,6 @@
       filterAria: 'Filter by category',
       skillsOnly: 'Skills',
       pluginsOnly: 'Plugins',
-      reasonix: 'Reasonix picks',
       lspFilter: 'Language servers',
       selectedLabel: 'Selected',
       itemUnit: 'items',
@@ -318,7 +313,6 @@
   function renderFilters() {
     const counts = {};
     for (const s of data.skills) counts[s.cat] = (counts[s.cat] ?? 0) + 1;
-    const installedCount = data.skills.filter(s => REASONIX_INSTALLED_IDS.has(s.id)).length;
     const cats = data.categories.filter(c => counts[c.id]);
 
     const pluginCount = data.skills.filter(s => s.cat === 'dsh').length;
@@ -336,7 +330,6 @@
     }
     filterBar.innerHTML = filter(SKILLS_CAT, t('skillsOnly'), skillCount)
       + filter(PLUGINS_CAT, t('pluginsOnly'), pluginCount)
-      + filter(INSTALLED_CAT, t('reasonix'), installedCount)
       + filter(LSP_CAT, t('lspFilter'), lspData.total)
       + '<hr>'
       + cats.filter(c => c.id !== DSH_CAT).map(c => filter(c.id, catLabel(c), counts[c.id])).join('');
@@ -358,9 +351,7 @@
     }
 
     let skills = data.skills;
-    if (currentCat === INSTALLED_CAT) {
-      skills = skills.filter(s => REASONIX_INSTALLED_IDS.has(s.id));
-    } else if (currentCat === PLUGINS_CAT) {
+    if (currentCat === PLUGINS_CAT) {
       skills = skills.filter(s => s.cat === DSH_CAT);
     } else if (currentCat === SKILLS_CAT) {
       skills = skills.filter(s => s.cat !== DSH_CAT);
