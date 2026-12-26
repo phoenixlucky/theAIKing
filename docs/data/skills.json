@@ -1,5 +1,5 @@
 {
-  "total": 263,
+  "total": 277,
   "categories": [
     {
       "id": "basic",
@@ -113,7 +113,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-06-04"
     },
     {
@@ -173,7 +173,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-06-04"
     },
     {
@@ -306,9 +306,9 @@
       "desc": "一句话生成动效视频：HTML/CSS/动画制作产品介绍/动态海报/知识视频，输出 MP4",
       "source": "heygen-com",
       "stars": null,
-      "ver": "v0.10.49",
+      "ver": "v0.10.73",
       "verKind": "release",
-      "verDate": "2026-12-18",
+      "verDate": "2026-12-26",
       "updated": "2026-06-05"
     },
     {
@@ -333,12 +333,12 @@
       "icon": "R",
       "repo": "https://github.com/remotion-dev/skills",
       "npm": null,
-      "desc": "用 React 代码批量制作视频：排行榜/数据周报/产品更新/固定栏目视频",
+      "desc": "用 React 代码批量制作视频：官方 14 个 skill 合集，主入口 remotion-best-practices 按任务路由",
       "source": "Remotion 官方",
-      "stars": null,
+      "stars": "⭐ 10.2k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-14",
+      "verDate": "2026-12-21",
       "updated": "2026-06-05"
     },
     {
@@ -441,9 +441,9 @@
       "desc": "AI Agent 专用 Office 文档工具：创建、编辑和自动化 Word/Excel/PPT，单二进制免装 Office",
       "source": "iOfficeAI",
       "stars": "⭐ 29.8k",
-      "ver": "v1.0.165",
+      "ver": "v1.0.166",
       "verKind": "release",
-      "verDate": "2026-12-14",
+      "verDate": "2026-12-22",
       "updated": "2026-08-12"
     },
     {
@@ -501,9 +501,9 @@
       "desc": "把技术类 PDF/EPUB/DOCX 书籍转化为可交互的 Agent Skill，按需加载章节",
       "source": "virgiliojr94",
       "stars": "⭐ 28k",
-      "ver": "v2.1.0",
+      "ver": "v2.2.0",
       "verKind": "release",
-      "verDate": "2026-12-03",
+      "verDate": "2026-12-20",
       "updated": "2026-06-20"
     },
     {
@@ -1238,7 +1238,7 @@
       "stars": null,
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-18",
+      "verDate": "2026-12-24",
       "updated": "2026-06-29"
     },
     {
@@ -1266,9 +1266,9 @@
       "desc": "开源 AI Agent 长期记忆平台：自托管知识图谱引擎，跨会话持久上下文",
       "source": "topoteretes",
       "stars": "⭐ 30.4k",
-      "ver": "v1.6.17",
+      "ver": "v1.6.19",
       "verKind": "release",
-      "verDate": "2026-12-18",
+      "verDate": "2026-12-24",
       "updated": "2026-06-29"
     },
     {
@@ -1281,9 +1281,9 @@
       "desc": "从 .claude 等目录提炼可复用结构化技能，系统化管理 Agent 能力",
       "source": "addyosmani",
       "stars": null,
-      "ver": "0.6.19",
+      "ver": "0.6.21",
       "verKind": "release",
-      "verDate": "2026-12-03",
+      "verDate": "2026-12-22",
       "updated": "2026-06-29"
     },
     {
@@ -1311,9 +1311,9 @@
       "desc": "一 CLI 零 API 费用实时抓取 Twitter/X、Reddit、YouTube、GitHub、Bilibili、小红书情报",
       "source": "Panniantong",
       "stars": null,
-      "ver": "v1.6.2",
+      "ver": "v1.6.3",
       "verKind": "release",
-      "verDate": "2026-12-12",
+      "verDate": "2026-12-22",
       "updated": "2026-06-29"
     },
     {
@@ -1326,9 +1326,9 @@
       "desc": "TypeScript 开源编码 Agent，高性能可扩展的 AI 编码助手",
       "source": "anomalyco",
       "stars": null,
-      "ver": "v2.6.4",
+      "ver": "v2.6.7",
       "verKind": "release",
-      "verDate": "2026-12-18",
+      "verDate": "2026-12-22",
       "updated": "2026-06-29"
     },
     {
@@ -1401,9 +1401,9 @@
       "desc": "把网站整成 LLM 能直接读的文本，不要 API Key 不要钱",
       "source": "unclecode",
       "stars": "⭐ 81k",
-      "ver": "v0.9.6",
+      "ver": "v0.9.7",
       "verKind": "release",
-      "verDate": "2026-11-20",
+      "verDate": "2026-12-24",
       "updated": "2026-07-01"
     },
     {
@@ -1506,9 +1506,9 @@
       "desc": "用电脑远程操控安卓手机，专治那些只有 App 没网页的数据源",
       "source": "Genymobile",
       "stars": "⭐ 149k",
-      "ver": "v5.1",
+      "ver": "v5.2",
       "verKind": "release",
-      "verDate": "2026-12-11",
+      "verDate": "2026-12-22",
       "updated": "2026-07-01"
     },
     {
@@ -1553,7 +1553,7 @@
       "stars": "⭐ 150k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-03",
+      "verDate": "2026-12-25",
       "updated": "2026-07-01"
     },
     {
@@ -1582,8 +1582,8 @@
       "source": "saysoph",
       "stars": "⭐ 41",
       "ver": null,
-      "verKind": "branch",
-      "verDate": "2026-03-24",
+      "verKind": null,
+      "verDate": null,
       "updated": "2026-08-01"
     },
     {
@@ -1971,9 +1971,9 @@
       "desc": "200+ WebGPU 特效组件：渐变/噪点/玻璃/金属/光效/畸变/转场/模糊/光标特效，支持 React/Vue/Svelte/Solid/JS/Framer",
       "source": "shader-effects-inc",
       "stars": "⭐ 3.6k",
-      "ver": "v5.1.1",
+      "ver": "v5.2.1",
       "verKind": "release",
-      "verDate": "2026-12-17",
+      "verDate": "2026-12-25",
       "updated": "2026-10-09"
     },
     {
@@ -2046,9 +2046,9 @@
       "desc": "把代码、文档、SQL、配置、PDF 变成可查询知识图谱：本地确定性 AST 解析，每条边可解释，无需向量库",
       "source": "Graphify-Labs",
       "stars": "⭐ 125k，YC S26",
-      "ver": "v0.9.131",
+      "ver": "v0.9.133",
       "verKind": "release",
-      "verDate": "2026-12-18",
+      "verDate": "2026-12-23",
       "updated": "2026-10-15"
     },
     {
@@ -2076,9 +2076,9 @@
       "desc": "让 AI 编码 Agent 更懂设计的技能：1 个 skill + 24 个命令 + 实时浏览器迭代 + 59 条确定性检测规则",
       "source": "pbakaus / Paul Bakaus",
       "stars": "⭐ 78.9k",
-      "ver": "ext-v1.5.6",
+      "ver": "skill-v4.13.21",
       "verKind": "release",
-      "verDate": "2026-12-18",
+      "verDate": "2026-12-25",
       "updated": "2026-10-15"
     },
     {
@@ -2181,9 +2181,9 @@
       "desc": "跨 Reddit/X/YouTube/TikTok/HN/Polymarket/GitHub 等平台，调研任何话题最近 30 天真实讨论，综合成带引用的简报",
       "source": "mvanhorn",
       "stars": "⭐ 63.9k",
-      "ver": "v5.0.1",
+      "ver": "v5.1.2",
       "verKind": "release",
-      "verDate": "2026-12-18",
+      "verDate": "2026-12-21",
       "updated": "2026-10-15"
     },
     {
@@ -2211,9 +2211,9 @@
       "desc": "面向营销的 AI Agent 技能合集：CRO、文案、SEO、分析、增长工程，40+ 个可复用营销技能",
       "source": "coreyhaines31 / Corey Haines",
       "stars": "⭐ 32.8k",
-      "ver": "v2.14.64",
+      "ver": "v2.14.65",
       "verKind": "release",
-      "verDate": "2026-12-17",
+      "verDate": "2026-12-22",
       "updated": "2026-10-15"
     },
     {
@@ -2241,9 +2241,9 @@
       "desc": "万物皆插件的开源 Agent Harness，Web UI / 桌面端 / CLI 三种形态，插件生态的底座",
       "source": "deepseek-ai",
       "stars": "⭐ 264k",
-      "ver": "dsh-v0.3.0-rc.4",
+      "ver": "dsh-v0.4.0-alpha.1",
       "verKind": "tag",
-      "verDate": "2026-12-17",
+      "verDate": "2026-12-23",
       "updated": "2026-10-28"
     },
     {
@@ -2256,9 +2256,9 @@
       "desc": "DSH 内置可视化插件市场：搜索、分类、一键安装升级，附带主题切换",
       "source": "dsh-market",
       "stars": "⭐ 9.3k",
-      "ver": "v1.88.5",
+      "ver": "v1.88.11",
       "verKind": "release",
-      "verDate": "2026-12-18",
+      "verDate": "2026-12-24",
       "updated": "2026-10-28"
     },
     {
@@ -2273,7 +2273,7 @@
       "stars": "⭐ 21.1k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-18",
+      "verDate": "2026-12-25",
       "updated": "2026-10-28"
     },
     {
@@ -2286,9 +2286,9 @@
       "desc": "上下文可视化与管理：组成、统计、演进、压缩、剪枝一目了然",
       "source": "bowenliang123",
       "stars": "⭐ 1.3k",
-      "ver": "v0.97.0",
+      "ver": "v0.100.1",
       "verKind": "release",
-      "verDate": "2026-12-17",
+      "verDate": "2026-12-25",
       "updated": "2026-10-28"
     },
     {
@@ -2301,9 +2301,9 @@
       "desc": "可扩展侧边栏底座：文件编辑/终端/侧边对话/Git/子代理页面，第三方可注册新页面",
       "source": "omdsh-dev",
       "stars": "⭐ 3.4k",
-      "ver": "v0.35.1",
+      "ver": "v0.36.0",
       "verKind": "release",
-      "verDate": "2026-12-13",
+      "verDate": "2026-12-22",
       "updated": "2026-10-28"
     },
     {
@@ -2331,9 +2331,9 @@
       "desc": "文本模型的「眼睛」：免费视觉链 + 像素级工具（问答/定位/裁剪/OCR/抠图）",
       "source": "ysr666",
       "stars": "⭐ 1.1k",
-      "ver": "v3.6.2",
+      "ver": "v3.8.0",
       "verKind": "release",
-      "verDate": "2026-12-14",
+      "verDate": "2026-12-25",
       "updated": "2026-10-28"
     },
     {
@@ -2346,9 +2346,9 @@
       "desc": "给不会联网的模型补上搜索：免注册免 Key，返回结构化 JSON 证据",
       "source": "liustack",
       "stars": "⭐ 433",
-      "ver": "v5.10.17",
+      "ver": "v5.10.19",
       "verKind": "release",
-      "verDate": "2026-11-25",
+      "verDate": "2026-12-24",
       "updated": "2026-10-28"
     },
     {
@@ -2406,9 +2406,9 @@
       "desc": "把表格/文档/幻灯片/多维表搬进 DSH，产出 xlsx/docx/pptx 并支持多 Agent 协作",
       "source": "dream-num",
       "stars": "⭐ 303",
-      "ver": "v0.8.0",
+      "ver": "v0.8.3",
       "verKind": "release",
-      "verDate": "2026-12-14",
+      "verDate": "2026-12-25",
       "updated": "2026-10-28"
     },
     {
@@ -2421,9 +2421,9 @@
       "desc": "火山引擎自进化上下文数据库，为 DSH 提供跨会话记忆、知识 RAG 与自动召回",
       "source": "volcengine",
       "stars": "⭐ 41k",
-      "ver": "v0.5.9",
+      "ver": "v0.6.0",
       "verKind": "release",
-      "verDate": "2026-12-14",
+      "verDate": "2026-12-24",
       "updated": "2026-10-28"
     },
     {
@@ -2436,9 +2436,9 @@
       "desc": "腾讯开源知识平台，给 DSH 四个只读工具：列库/混合检索/文档重组/带引用作答",
       "source": "Tencent",
       "stars": "⭐ 35.7k",
-      "ver": "v0.9.1",
+      "ver": "v0.9.3",
       "verKind": "release",
-      "verDate": "2026-11-24",
+      "verDate": "2026-12-25",
       "updated": "2026-10-28"
     },
     {
@@ -2481,9 +2481,9 @@
       "desc": "在 DSH 里读 RSS：频道发现、原文/中文版本切换，并就当前文章向 AI 追问",
       "source": "joeseesun",
       "stars": "⭐ 54",
-      "ver": "v0.9.10",
+      "ver": "v0.9.11",
       "verKind": "release",
-      "verDate": "2026-12-17",
+      "verDate": "2026-12-24",
       "updated": "2026-10-28"
     },
     {
@@ -2496,9 +2496,9 @@
       "desc": "在 DSH 中读 EPUB/PDF/TXT/Markdown，划线、听书、记生词并导出笔记",
       "source": "joeseesun",
       "stars": "⭐ 5",
-      "ver": "v1.9.7",
+      "ver": "v1.9.8",
       "verKind": "release",
-      "verDate": "2026-12-17",
+      "verDate": "2026-12-24",
       "updated": "2026-10-28"
     },
     {
@@ -2511,9 +2511,9 @@
       "desc": "在 DSH 里逛 13,561 条设计参考、106 个交互标本，做审美测验并沉淀 Markdown 笔记",
       "source": "joeseesun",
       "stars": "⭐ 10",
-      "ver": "v0.1.10",
+      "ver": "v0.1.11",
       "verKind": "release",
-      "verDate": "2026-12-17",
+      "verDate": "2026-12-24",
       "updated": "2026-10-28"
     },
     {
@@ -2526,9 +2526,9 @@
       "desc": "DSH 起点页：会话搜索、今日重点、待办、记录与专注计时，一打开就知道该做什么",
       "source": "joeseesun",
       "stars": "⭐ 10",
-      "ver": "v0.3.9",
+      "ver": "v0.3.10",
       "verKind": "release",
-      "verDate": "2026-12-17",
+      "verDate": "2026-12-24",
       "updated": "2026-10-28"
     },
     {
@@ -2573,7 +2573,7 @@
       "stars": "⭐ 62.1k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-18",
+      "verDate": "2026-12-22",
       "updated": "2026-10-28"
     },
     {
@@ -2616,9 +2616,9 @@
       "desc": "让 Claude 做出获奖级电影感落地页：40 个示例提示词 + 媒体架 + 55 条技法配方 + 截图自检修复循环",
       "source": "Motionsites-AI",
       "stars": "⭐ 903",
-      "ver": "v2.0.0",
+      "ver": "v3.0.0",
       "verKind": "release",
-      "verDate": "2026-11-23",
+      "verDate": "2026-12-25",
       "updated": "2026-10-29"
     },
     {
@@ -2706,9 +2706,9 @@
       "desc": "DSH 归档会话管理器：960px 居中面板统一搜索/收藏/预览/恢复/清理已归档与未归档会话，含空闲清理与孤儿子代理回收",
       "source": "MichengAI",
       "stars": "⭐ 283",
-      "ver": "v1.10.3",
+      "ver": "v1.12.0",
       "verKind": "release",
-      "verDate": "2026-12-18",
+      "verDate": "2026-12-25",
       "updated": "2026-11-04"
     },
     {
@@ -2721,9 +2721,9 @@
       "desc": "DeepSeek Harness 的 Android 客户端：手机本机装 Linux 环境直接跑 DSH，也能远程遥控电脑/服务器上的 DSH",
       "source": "ccch1mneyyy",
       "stars": "⭐ 8.4k",
-      "ver": "v2.1.1",
+      "ver": "v2.3.3",
       "verKind": "release",
-      "verDate": "2026-12-18",
+      "verDate": "2026-12-23",
       "updated": "2026-11-04"
     },
     {
@@ -2826,9 +2826,9 @@
       "desc": "让 DSH Agent 真正操作 Windows 桌面与网页：UIA 读控件、OCR 读屏、后台点击输入、窗口管理，网页走 CDP 不抢鼠标",
       "source": "Yu-tao-Li（npm 0.5.7）",
       "stars": null,
-      "ver": "v0.7.1",
+      "ver": "v0.7.2",
       "verKind": "release",
-      "verDate": "2026-12-17",
+      "verDate": "2026-12-22",
       "updated": "2026-11-14"
     },
     {
@@ -2856,9 +2856,9 @@
       "desc": "给编码 Agent 一个本地视频剪辑器：42 个 FFmpeg 工具 + 机器可读契约 + MCP server，剪片/字幕/改幅/响度/平台导出并自检",
       "source": "kajisho5",
       "stars": "⭐ 6.9k",
-      "ver": "v4.40.39",
+      "ver": "v5.1.0",
       "verKind": "release",
-      "verDate": "2026-12-18",
+      "verDate": "2026-12-25",
       "updated": "2026-11-17"
     },
     {
@@ -2873,7 +2873,7 @@
       "stars": "⭐ 6.4k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-18",
+      "verDate": "2026-12-24",
       "updated": "2026-12-08"
     },
     {
@@ -3533,7 +3533,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3548,7 +3548,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3563,7 +3563,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3578,7 +3578,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3593,7 +3593,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3608,7 +3608,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3623,7 +3623,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3638,7 +3638,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3653,7 +3653,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3668,7 +3668,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3683,7 +3683,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3698,7 +3698,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3713,7 +3713,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3728,7 +3728,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3743,7 +3743,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3758,7 +3758,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3773,7 +3773,7 @@
       "stars": "⭐ 207.6k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-04",
+      "verDate": "2026-12-22",
       "updated": "2026-12-13"
     },
     {
@@ -3788,7 +3788,7 @@
       "stars": "⭐ 443",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-12",
+      "verDate": "2026-12-23",
       "updated": "2026-12-14"
     },
     {
@@ -3803,7 +3803,7 @@
       "stars": "⭐ 3.2k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-11",
+      "verDate": "2026-12-22",
       "updated": "2026-12-14"
     },
     {
@@ -3818,7 +3818,7 @@
       "stars": "⭐ 3.2k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-11",
+      "verDate": "2026-12-22",
       "updated": "2026-12-14"
     },
     {
@@ -3833,7 +3833,7 @@
       "stars": "⭐ 3.2k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-11",
+      "verDate": "2026-12-22",
       "updated": "2026-12-14"
     },
     {
@@ -3848,7 +3848,7 @@
       "stars": "⭐ 3.2k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-11",
+      "verDate": "2026-12-22",
       "updated": "2026-12-14"
     },
     {
@@ -3863,7 +3863,7 @@
       "stars": "⭐ 3.2k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-11",
+      "verDate": "2026-12-22",
       "updated": "2026-12-14"
     },
     {
@@ -3878,7 +3878,7 @@
       "stars": "⭐ 3.2k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-11",
+      "verDate": "2026-12-22",
       "updated": "2026-12-14"
     },
     {
@@ -3893,7 +3893,7 @@
       "stars": "⭐ 3.2k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-11",
+      "verDate": "2026-12-22",
       "updated": "2026-12-14"
     },
     {
@@ -3908,7 +3908,7 @@
       "stars": "⭐ 3.2k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-11",
+      "verDate": "2026-12-22",
       "updated": "2026-12-14"
     },
     {
@@ -3923,7 +3923,7 @@
       "stars": "⭐ 3.2k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-11",
+      "verDate": "2026-12-22",
       "updated": "2026-12-14"
     },
     {
@@ -3938,7 +3938,7 @@
       "stars": "⭐ 3.2k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-11",
+      "verDate": "2026-12-22",
       "updated": "2026-12-14"
     },
     {
@@ -3953,7 +3953,7 @@
       "stars": "⭐ 3.2k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-11",
+      "verDate": "2026-12-22",
       "updated": "2026-12-14"
     },
     {
@@ -3968,7 +3968,7 @@
       "stars": "⭐ 3.2k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-11",
+      "verDate": "2026-12-22",
       "updated": "2026-12-14"
     },
     {
@@ -3983,7 +3983,7 @@
       "stars": "⭐ 3.2k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-11",
+      "verDate": "2026-12-22",
       "updated": "2026-12-14"
     },
     {
@@ -3998,7 +3998,7 @@
       "stars": "⭐ 3.2k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-11",
+      "verDate": "2026-12-22",
       "updated": "2026-12-14"
     },
     {
@@ -4013,7 +4013,7 @@
       "stars": "⭐ 3.2k",
       "ver": null,
       "verKind": "branch",
-      "verDate": "2026-12-11",
+      "verDate": "2026-12-22",
       "updated": "2026-12-14"
     },
     {
@@ -4041,10 +4041,220 @@
       "desc": "DSH 提示词 / 预设 / 宿主补丁层的「破甲」插件：5 档模式 + 22 槽位库 + 25 专家编队，面板热切换、补丁可一键还原",
       "source": "Minglink",
       "stars": "⭐ 4.5k",
-      "ver": "v3.0.1",
+      "ver": "v3.1.7",
       "verKind": "release",
-      "verDate": "2026-12-18",
+      "verDate": "2026-12-24",
       "updated": "2026-12-19"
+    },
+    {
+      "id": 266,
+      "name": "remotion-best-practices",
+      "cat": "video",
+      "icon": "R",
+      "repo": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-best-practices",
+      "npm": null,
+      "desc": "Remotion 全家桶路由：不确定该用哪个子技能时先加载它，按任务分派到 create / markup / studio / render 等",
+      "source": "Remotion 官方",
+      "stars": "⭐ 10.2k",
+      "ver": null,
+      "verKind": "branch",
+      "verDate": "2026-12-21",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": 267,
+      "name": "remotion-create",
+      "cat": "video",
+      "icon": "R",
+      "repo": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-create",
+      "npm": null,
+      "desc": "新建 Remotion 项目或合成：判断空目录/已有项目，用 create-video 脚手架并装依赖",
+      "source": "Remotion 官方",
+      "stars": "⭐ 10.2k",
+      "ver": null,
+      "verKind": "branch",
+      "verDate": "2026-12-21",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": 268,
+      "name": "remotion-markup",
+      "cat": "video",
+      "icon": "R",
+      "repo": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-markup",
+      "npm": null,
+      "desc": "写 Remotion React 渲染代码的准则：合成、动画、布局、排版、媒体元素、特效、音频、字体与时序",
+      "source": "Remotion 官方",
+      "stars": "⭐ 10.2k",
+      "ver": null,
+      "verKind": "branch",
+      "verDate": "2026-12-21",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": 269,
+      "name": "remotion-studio",
+      "cat": "video",
+      "icon": "R",
+      "repo": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-studio",
+      "npm": null,
+      "desc": "启动 Remotion Studio 实时预览与调整视频（npx remotion studio，支持 --no-open 配合内置浏览器）",
+      "source": "Remotion 官方",
+      "stars": "⭐ 10.2k",
+      "ver": null,
+      "verKind": "branch",
+      "verDate": "2026-12-21",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": 270,
+      "name": "remotion-render",
+      "cat": "video",
+      "icon": "R",
+      "repo": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-render",
+      "npm": null,
+      "desc": "渲染导出视频、音频或静帧，或导出可编辑的 OpenTimelineIO 时间线",
+      "source": "Remotion 官方",
+      "stars": "⭐ 10.2k",
+      "ver": null,
+      "verKind": "branch",
+      "verDate": "2026-12-21",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": 271,
+      "name": "remotion-maps",
+      "cat": "video",
+      "icon": "R",
+      "repo": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-maps",
+      "npm": null,
+      "desc": "Remotion 地图动画：静态卫星图、Mapbox、路线轨迹与标记点、地理讲解、3D 飞越（CesiumJS）",
+      "source": "Remotion 官方",
+      "stars": "⭐ 10.2k",
+      "ver": null,
+      "verKind": "branch",
+      "verDate": "2026-12-21",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": 272,
+      "name": "remotion-elements",
+      "cat": "video",
+      "icon": "R",
+      "repo": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-elements",
+      "npm": null,
+      "desc": "查找并导入别人分享的 Elements（可复用 React 视频组件）：如加下三分之一条、片头等",
+      "source": "Remotion 官方",
+      "stars": "⭐ 10.2k",
+      "ver": null,
+      "verKind": "branch",
+      "verDate": "2026-12-21",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": 273,
+      "name": "remotion-captions",
+      "cat": "video",
+      "icon": "R",
+      "repo": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-captions",
+      "npm": null,
+      "desc": "Remotion 字幕技能：统一用 @remotion/captions 的 Caption JSON 类型处理与样式",
+      "source": "Remotion 官方",
+      "stars": "⭐ 10.2k",
+      "ver": null,
+      "verKind": "branch",
+      "verDate": "2026-12-21",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": 274,
+      "name": "remotion-saas",
+      "cat": "video",
+      "icon": "R",
+      "repo": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-saas",
+      "npm": null,
+      "desc": "用 Remotion 做产品与 SaaS 的架构指南：模板/框架选择、<Player> 嵌入、渲染与产品集成",
+      "source": "Remotion 官方",
+      "stars": "⭐ 10.2k",
+      "ver": null,
+      "verKind": "branch",
+      "verDate": "2026-12-21",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": 275,
+      "name": "remotion-interactivity",
+      "cat": "video",
+      "icon": "R",
+      "repo": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-interactivity",
+      "npm": null,
+      "desc": "组织 JSX 结构让 Studio 里的元素默认可选中、拖动、裁剪、调样式",
+      "source": "Remotion 官方",
+      "stars": "⭐ 10.2k",
+      "ver": null,
+      "verKind": "branch",
+      "verDate": "2026-12-21",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": 276,
+      "name": "remotion-docs",
+      "cat": "video",
+      "icon": "R",
+      "repo": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-docs",
+      "npm": null,
+      "desc": "查询最新 Remotion 文档：Algolia 搜索并抓取页面为 Markdown，写代码前核对 API 与组件 props",
+      "source": "Remotion 官方",
+      "stars": "⭐ 10.2k",
+      "ver": null,
+      "verKind": "branch",
+      "verDate": "2026-12-21",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": 277,
+      "name": "remotion-license",
+      "cat": "video",
+      "icon": "R",
+      "repo": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-license",
+      "npm": null,
+      "desc": "查 Remotion 许可与条款、FAQ，并购买公司授权（可配合 Remotion MCP 开结账与管理成员）",
+      "source": "Remotion 官方",
+      "stars": "⭐ 10.2k",
+      "ver": null,
+      "verKind": "branch",
+      "verDate": "2026-12-21",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": 278,
+      "name": "remotion-upgrade",
+      "cat": "video",
+      "icon": "R",
+      "repo": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-upgrade",
+      "npm": null,
+      "desc": "升级 Remotion 及兼容的 Mediabunny 依赖，同时保持已安装的 agent skills 不变",
+      "source": "Remotion 官方",
+      "stars": "⭐ 10.2k",
+      "ver": null,
+      "verKind": "branch",
+      "verDate": "2026-12-21",
+      "updated": "2026-12-26"
+    },
+    {
+      "id": 279,
+      "name": "remotion-multimedia",
+      "cat": "video",
+      "icon": "R",
+      "repo": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-multimedia",
+      "npm": null,
+      "desc": "用 Mediabunny 在浏览器 / Node.js / Bun 读取音视频元数据：时长、分辨率等",
+      "source": "Remotion 官方",
+      "stars": "⭐ 10.2k",
+      "ver": null,
+      "verKind": "branch",
+      "verDate": "2026-12-21",
+      "updated": "2026-12-26"
     }
   ]
 }
